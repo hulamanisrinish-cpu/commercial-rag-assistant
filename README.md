@@ -20,7 +20,7 @@ A research + product grade Gen AI system for fintech commercial marketing: hybri
 [![Tests](https://img.shields.io/badge/pytest-33%20passing-22C55E?logo=pytest&logoColor=white)](backend/tests)
 [![CI gates](https://img.shields.io/badge/CI%20gates-local%20passing-22C55E?logo=githubactions&logoColor=white)](#reproducibility)
 [![Synthetic data](https://img.shields.io/badge/Data-100%25%20synthetic-8B5CF6)](#responsible-ai--guardrails)
-[![Not affiliated with American Express](https://img.shields.io/badge/Not%20affiliated%20with-American%20Express-0B1026)](#license)
+
 
 [**Repository**](https://github.com/hulamanisrinish-cpu/commercial-rag-assistant) · [**Run locally in 2 commands**](#quickstart) · [**Dashboard tour**](#dashboard-tour) · [**Evaluation**](#evaluation) · [**API**](#api-reference)
 
