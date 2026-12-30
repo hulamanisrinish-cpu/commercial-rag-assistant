@@ -1,0 +1,22 @@
+# Commercial RAG Assistant — backend runtime requirements (Python 3.10+; tested on 3.14.8)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+langchain-core>=0.3
+langchain-text-splitters>=0.3
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+scikit-learn>=1.4
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+httpx>=0.27
+joblib>=1.4
+
+# Dev / test
+pytest>=8.0
+
+# Optional real-LLM judge evaluation. It needs wheels that may not exist on Python 3.14.
+# Install with: pip install "ragas>=0.2"
+# The evaluation reports judge_available=false and uses offline RAGAS-style proxies when absent.

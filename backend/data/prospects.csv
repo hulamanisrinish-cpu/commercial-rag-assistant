@@ -1,0 +1,501 @@
+prospect_id,company_name,industry,company_size,employees,annual_revenue_musd,years_in_business,monthly_spend_fuel,monthly_spend_travel,monthly_spend_software,monthly_spend_inventory,monthly_spend_advertising,current_card_usage,digital_engagement_score,active_campaign,latent_acquisition_probability,acquisition
+P-0001,Northstar Freight Inc.,hospitality,enterprise,2338,485.47,22,20100,40900,5000,34800,4700,competitor,60,None,0.6054,1
+P-0002,Blue Harbor Freight LLC,manufacturing,enterprise,2116,881.36,21,13700,3800,5700,45700,4900,competitor,49,Spring Growth,0.6633,1
+P-0003,Cedar Freight Co.,retail,small,42,10.11,7,500,2100,1700,9300,5200,own_primary,44,Supplier Spotlight,0.0976,0
+P-0004,Summit Freight Group,logistics,micro,7,2.53,7,3400,700,500,1800,200,own_partial,47,Q4 Readiness,0.097,0
+P-0005,Ironwood Freight Holdings,saas,mid,272,55.28,11,500,6900,17600,500,7400,competitor,23,Fleet Refresh,0.462,1
+P-0006,Brightline Freight Inc.,hospitality,enterprise,3020,812.11,22,56000,76000,22100,137200,12100,competitor,58,None,0.7132,1
+P-0007,Atlas Freight LLC,healthcare,mid,88,25.57,17,2900,3000,14700,17700,3500,own_partial,32,None,0.2502,0
+P-0008,Harborview Freight Co.,healthcare,mid,187,50.01,15,2100,3900,6200,21400,4900,own_partial,53,None,0.2844,0
+P-0009,Maple Freight Group,hospitality,mid,80,27.29,11,8200,4500,2900,8600,1900,competitor,73,None,0.4482,0
+P-0010,Redwood Freight Holdings,retail,enterprise,1778,655.85,23,5800,10800,7700,54600,27300,none,77,None,0.7815,0
+P-0011,Silverbrook Freight Inc.,healthcare,mid,157,60.64,12,3100,6500,12200,36500,19200,own_primary,24,None,0.1397,0
+P-0012,Copper Freight LLC,hospitality,mid,231,70.92,12,10700,14400,2500,27800,1800,own_partial,29,Fleet Refresh,0.2487,1
+P-0013,Granite Freight Co.,hospitality,mid,372,138.53,13,8200,11200,2800,30200,2300,competitor,48,Spring Growth,0.4661,1
+P-0014,Juniper Freight Group,logistics,micro,7,3.02,5,1400,1100,200,1200,200,own_partial,82,Supplier Spotlight,0.1205,1
+P-0015,Lakeshore Freight Holdings,manufacturing,small,32,12.39,1,700,600,500,3700,500,competitor,31,Spring Growth,0.149,0
+P-0016,Oakline Freight Inc.,healthcare,mid,107,48.12,13,1000,2200,8600,15100,5000,own_partial,85,Spring Growth,0.4298,0
+P-0017,Pinecrest Freight LLC,hospitality,small,35,9.85,0,2400,2800,1100,5100,200,competitor,23,None,0.1154,0
+P-0018,Riverstone Freight Co.,hospitality,micro,5,1.47,3,900,1200,300,1900,200,own_primary,46,None,0.0224,0
+P-0019,Clearwater Freight Group,saas,micro,6,2.31,0,100,400,500,100,600,competitor,63,None,0.1074,0
+P-0020,Halcyon Freight Holdings,healthcare,small,22,9.74,6,1000,1000,2800,4200,3000,own_primary,59,Digital Push,0.1063,0
+P-0021,Northstar Supply Inc.,retail,micro,6,2.49,1,100,200,100,2400,800,competitor,52,Fleet Refresh,0.0875,0
+P-0022,Blue Harbor Supply LLC,logistics,enterprise,2975,687.58,22,37900,12200,10000,17400,4500,own_primary,37,Spring Growth,0.3794,0
+P-0023,Cedar Supply Co.,hospitality,micro,7,1.79,5,400,900,100,900,200,competitor,78,Q4 Readiness,0.1241,0
+P-0024,Summit Supply Group,retail,small,70,13.23,6,300,1800,900,4100,2000,competitor,64,None,0.2353,0
+P-0025,Ironwood Supply Holdings,healthcare,small,28,8.37,6,1400,1700,4000,5300,2400,own_primary,17,Q4 Readiness,0.0609,0
+P-0026,Brightline Supply Inc.,healthcare,small,43,7.02,5,1500,2100,5100,18400,3900,own_primary,45,Fleet Refresh,0.1032,0
+P-0027,Atlas Supply LLC,healthcare,mid,297,71.24,11,1200,1700,4500,24400,3800,competitor,77,Q4 Readiness,0.5288,0
+P-0028,Harborview Supply Co.,saas,small,63,24.22,5,100,1300,2700,100,3100,own_partial,73,Spring Growth,0.2674,0
+P-0029,Maple Supply Group,logistics,mid,97,41.05,13,15200,9600,6900,9800,3500,competitor,40,None,0.461,1
+P-0030,Redwood Supply Holdings,logistics,small,51,14.6,2,3000,1700,300,1700,200,competitor,74,None,0.2813,0
+P-0031,Silverbrook Supply Inc.,logistics,mid,342,98.02,12,20500,6500,2000,8900,1500,competitor,42,None,0.4649,0
+P-0032,Copper Supply LLC,logistics,small,61,10.25,0,7600,3500,1800,4900,1300,competitor,46,None,0.2494,0
+P-0033,Granite Supply Co.,retail,enterprise,1736,472.88,15,9000,36600,19900,195300,88800,competitor,40,None,0.5799,0
+P-0034,Juniper Supply Group,retail,small,30,9.81,0,200,1000,1100,2300,3500,competitor,77,Fleet Refresh,0.2844,0
+P-0035,Lakeshore Supply Holdings,manufacturing,mid,94,21.55,20,3400,2300,2300,18800,2300,competitor,57,Spring Growth,0.5386,1
+P-0036,Oakline Supply Inc.,logistics,small,73,13.79,3,4100,1200,900,2200,400,own_partial,35,Q4 Readiness,0.1399,0
+P-0037,Pinecrest Supply LLC,manufacturing,mid,277,64.14,13,4100,1800,900,15200,1900,none,47,None,0.4664,0
+P-0038,Riverstone Supply Co.,retail,micro,1,0.23,3,100,300,300,1100,1100,competitor,64,None,0.0928,0
+P-0039,Clearwater Supply Group,retail,mid,366,133.87,16,2500,8000,3700,18000,20400,none,9,Q4 Readiness,0.467,0
+P-0040,Halcyon Supply Holdings,saas,mid,274,107.79,20,3400,17100,38000,1900,27000,competitor,66,Digital Push,0.7695,1
+P-0041,Northstar Logistics Inc.,manufacturing,micro,1,0.24,6,800,400,200,1500,400,none,60,None,0.1496,1
+P-0042,Blue Harbor Logistics LLC,logistics,mid,335,97.64,2,23000,11300,6600,6000,2400,none,67,Supplier Spotlight,0.6442,1
+P-0043,Cedar Logistics Co.,retail,mid,165,44.38,17,3000,4800,3000,29700,21000,competitor,85,Fleet Refresh,0.6736,1
+P-0044,Summit Logistics Group,logistics,enterprise,483,120.03,29,71400,21100,23000,59400,9500,none,73,None,0.82,1
+P-0045,Ironwood Logistics Holdings,healthcare,small,14,6.22,8,300,1000,2300,8700,1100,none,76,Supplier Spotlight,0.4324,0
+P-0046,Brightline Logistics Inc.,logistics,small,10,2.99,14,7300,1900,600,2100,700,none,52,None,0.4453,1
+P-0047,Atlas Logistics LLC,logistics,enterprise,2161,682.26,19,122300,38100,19400,63500,14000,own_partial,30,None,0.5108,0
+P-0048,Harborview Logistics Co.,hospitality,micro,8,2.81,6,600,700,200,800,200,own_partial,59,None,0.0466,0
+P-0049,Maple Logistics Group,healthcare,mid,132,21.87,13,900,3800,7200,20300,4100,competitor,17,None,0.2734,1
+P-0050,Redwood Logistics Holdings,hospitality,enterprise,1497,342.93,24,16400,26200,2900,48600,2300,own_partial,47,None,0.3823,1
+P-0051,Silverbrook Logistics Inc.,retail,micro,3,0.6,0,200,600,200,4200,1200,competitor,53,Digital Push,0.1021,0
+P-0052,Copper Logistics LLC,retail,enterprise,3151,1025.8,22,4900,17300,5500,68900,48300,competitor,61,Q4 Readiness,0.755,1
+P-0053,Granite Logistics Co.,retail,enterprise,800,142.23,31,5300,17300,13700,44400,47400,competitor,47,Digital Push,0.6394,0
+P-0054,Juniper Logistics Group,manufacturing,micro,9,2.86,0,1200,200,100,1500,200,competitor,66,None,0.0999,0
+P-0055,Lakeshore Logistics Holdings,retail,small,59,15.62,10,400,1100,1000,6900,3200,competitor,32,None,0.1904,0
+P-0056,Oakline Logistics Inc.,manufacturing,small,60,17.44,15,1100,500,300,3600,300,competitor,45,None,0.2238,0
+P-0057,Pinecrest Logistics LLC,hospitality,mid,274,79.11,11,5400,8200,1400,10000,1100,own_partial,22,Q4 Readiness,0.184,1
+P-0058,Riverstone Logistics Co.,healthcare,mid,245,58.41,11,1600,5300,9600,19200,4900,none,58,Q4 Readiness,0.5709,1
+P-0059,Clearwater Logistics Group,hospitality,mid,142,40.67,13,6800,10200,3200,13000,800,none,55,Spring Growth,0.5463,1
+P-0060,Halcyon Logistics Holdings,retail,enterprise,883,183.6,18,8100,26000,27600,98000,61600,own_partial,62,Digital Push,0.5289,0
+P-0061,Northstar Foods Inc.,manufacturing,micro,5,0.77,2,700,400,500,2100,400,own_primary,63,None,0.033,0
+P-0062,Blue Harbor Foods LLC,hospitality,small,36,5.96,7,1700,1500,600,2800,200,competitor,72,None,0.2372,1
+P-0063,Cedar Foods Co.,retail,enterprise,543,99.83,28,6500,12900,7100,78200,59900,own_partial,70,Spring Growth,0.5835,1
+P-0064,Summit Foods Group,saas,micro,8,1.74,0,100,800,2100,100,1500,competitor,49,None,0.1227,0
+P-0065,Ironwood Foods Holdings,hospitality,small,43,11.05,4,4700,4900,2000,5000,800,competitor,92,None,0.3552,0
+P-0066,Brightline Foods Inc.,retail,micro,9,2.68,6,200,400,400,1100,1400,own_primary,60,Supplier Spotlight,0.0408,0
+P-0067,Atlas Foods LLC,healthcare,enterprise,952,455.22,19,10200,13500,56400,96500,20600,own_partial,68,None,0.5246,1
+P-0068,Harborview Foods Co.,retail,micro,3,0.95,0,100,300,200,1300,1500,own_primary,74,Fleet Refresh,0.0398,0
+P-0069,Maple Foods Group,manufacturing,small,69,30.43,7,1300,300,600,3100,400,none,59,None,0.293,1
+P-0070,Redwood Foods Holdings,manufacturing,mid,229,51.97,9,7400,5300,3700,33800,5100,own_primary,46,None,0.1662,1
+P-0071,Silverbrook Foods Inc.,healthcare,mid,259,76.13,18,800,2300,4100,8700,2300,own_partial,51,Supplier Spotlight,0.3002,0
+P-0072,Copper Foods LLC,retail,small,40,11.12,4,500,1600,600,4400,1800,none,14,None,0.1549,0
+P-0073,Granite Foods Co.,healthcare,small,22,8.44,12,700,1400,5100,7400,4800,none,35,Fleet Refresh,0.3647,1
+P-0074,Juniper Foods Group,retail,small,61,9.52,5,400,1600,1000,6000,3100,own_partial,55,None,0.1308,0
+P-0075,Lakeshore Foods Holdings,retail,small,74,16.96,8,300,800,400,4100,1700,competitor,51,None,0.1964,0
+P-0076,Oakline Foods Inc.,saas,enterprise,2347,484.18,23,4100,33300,72800,4900,82700,none,79,Supplier Spotlight,0.8993,1
+P-0077,Pinecrest Foods LLC,manufacturing,small,13,4.43,7,900,600,300,5700,1000,competitor,34,None,0.1668,0
+P-0078,Riverstone Foods Co.,manufacturing,micro,3,0.87,0,1100,500,500,2500,300,own_primary,25,None,0.0182,0
+P-0079,Clearwater Foods Group,healthcare,micro,5,1.13,0,100,400,600,1300,200,own_primary,52,None,0.0194,0
+P-0080,Halcyon Foods Holdings,retail,small,36,11.06,9,100,1000,200,2800,1600,own_primary,28,None,0.0449,1
+P-0081,Northstar Clinics Inc.,retail,enterprise,1602,323.71,23,4800,17500,6400,97100,50100,none,80,None,0.7869,1
+P-0082,Blue Harbor Clinics LLC,healthcare,small,75,28.72,8,100,400,1300,3400,500,own_primary,28,Fleet Refresh,0.0524,0
+P-0083,Cedar Clinics Co.,logistics,micro,1,0.34,11,700,300,300,700,100,competitor,81,Q4 Readiness,0.2031,1
+P-0084,Summit Clinics Group,manufacturing,small,37,17.45,10,5800,1800,700,10000,1400,competitor,75,None,0.3857,0
+P-0085,Ironwood Clinics Holdings,saas,mid,397,141.91,15,500,7600,19200,1100,20100,competitor,50,Supplier Spotlight,0.6436,0
+P-0086,Brightline Clinics Inc.,logistics,mid,187,51.05,15,23300,8000,5200,20100,2000,own_partial,47,Supplier Spotlight,0.4235,1
+P-0087,Atlas Clinics LLC,healthcare,small,56,17.0,6,800,1200,3400,12200,2800,none,62,Spring Growth,0.403,0
+P-0088,Harborview Clinics Co.,retail,small,39,12.84,1,300,800,700,5000,1600,none,56,None,0.2378,0
+P-0089,Maple Clinics Group,saas,small,35,11.96,0,300,1800,5600,200,5200,competitor,70,None,0.3518,0
+P-0090,Redwood Clinics Holdings,hospitality,small,24,9.9,14,1700,2500,300,2100,100,competitor,99,None,0.3772,1
+P-0091,Silverbrook Clinics Inc.,hospitality,mid,165,50.16,20,12800,14100,3200,15800,1200,none,42,Digital Push,0.5906,0
+P-0092,Copper Clinics LLC,retail,mid,274,108.42,7,2600,2500,2000,32400,10300,none,85,None,0.6065,0
+P-0093,Granite Clinics Co.,logistics,mid,151,37.91,15,25800,6700,4700,14300,1000,own_partial,56,Q4 Readiness,0.4594,0
+P-0094,Juniper Clinics Group,logistics,micro,6,2.46,10,800,400,200,400,0,competitor,46,None,0.1002,0
+P-0095,Lakeshore Clinics Holdings,hospitality,mid,212,92.27,9,24600,21100,7000,25200,2700,own_partial,31,None,0.2342,0
+P-0096,Oakline Clinics Inc.,manufacturing,small,39,7.83,6,3500,700,800,4600,900,own_primary,29,Fleet Refresh,0.0739,0
+P-0097,Pinecrest Clinics LLC,healthcare,micro,2,0.5,10,100,100,500,1100,200,own_primary,32,None,0.0185,0
+P-0098,Riverstone Clinics Co.,healthcare,small,53,17.02,6,300,800,2000,8800,2700,own_partial,42,None,0.1136,0
+P-0099,Clearwater Clinics Group,retail,micro,1,0.48,0,100,200,200,800,500,competitor,63,None,0.0703,0
+P-0100,Halcyon Clinics Holdings,saas,mid,231,68.64,15,1100,16300,31000,1600,23400,none,46,Digital Push,0.7288,0
+P-0101,Northstar Labs Inc.,saas,small,49,19.6,8,1100,7400,16500,900,10600,competitor,51,Fleet Refresh,0.4804,1
+P-0102,Blue Harbor Labs LLC,hospitality,mid,206,51.1,7,16500,27300,3400,35300,6400,none,76,None,0.6006,1
+P-0103,Cedar Labs Co.,manufacturing,small,31,4.37,3,1400,700,600,5900,400,own_primary,64,None,0.0786,1
+P-0104,Summit Labs Group,logistics,small,68,31.24,9,11000,12200,4300,11400,3100,competitor,62,Supplier Spotlight,0.4773,1
+P-0105,Ironwood Labs Holdings,manufacturing,small,20,10.39,4,3700,3000,2000,6700,2100,own_primary,34,None,0.0698,0
+P-0106,Brightline Labs Inc.,saas,mid,181,49.66,14,400,6300,13300,700,8000,competitor,48,None,0.5176,1
+P-0107,Atlas Labs LLC,saas,micro,3,0.78,0,0,500,700,100,1300,own_partial,55,None,0.0613,0
+P-0108,Harborview Labs Co.,saas,mid,320,124.02,17,800,9900,21100,800,17500,none,46,Digital Push,0.7241,0
+P-0109,Maple Labs Group,saas,mid,117,17.77,8,1400,6100,15300,1900,13300,competitor,63,None,0.5459,0
+P-0110,Redwood Labs Holdings,saas,mid,314,138.76,8,600,8300,21500,1000,16300,competitor,64,None,0.5854,1
+P-0111,Silverbrook Labs Inc.,saas,small,39,15.29,8,400,1800,5400,300,3100,competitor,98,None,0.5144,0
+P-0112,Copper Labs LLC,retail,mid,330,49.67,17,2800,6200,4200,18700,14000,competitor,54,Q4 Readiness,0.5375,1
+P-0113,Granite Labs Co.,manufacturing,small,13,3.17,5,1200,700,600,4100,500,own_primary,41,None,0.0565,0
+P-0114,Juniper Labs Group,retail,small,42,12.35,4,100,600,300,3000,1800,competitor,67,None,0.204,0
+P-0115,Lakeshore Labs Holdings,manufacturing,small,44,11.89,0,4400,1000,1000,7600,1500,competitor,81,None,0.3122,1
+P-0116,Oakline Labs Inc.,healthcare,mid,291,118.01,15,3600,4500,21400,33600,7300,own_primary,37,Supplier Spotlight,0.2194,0
+P-0117,Pinecrest Labs LLC,retail,small,12,3.95,8,300,1500,400,10400,3100,own_partial,15,Supplier Spotlight,0.1015,0
+P-0118,Riverstone Labs Co.,hospitality,mid,182,57.04,10,4400,4400,2200,19500,800,competitor,80,None,0.4531,0
+P-0119,Clearwater Labs Group,logistics,micro,4,1.29,2,1400,1600,300,800,200,none,63,Supplier Spotlight,0.2025,1
+P-0120,Halcyon Labs Holdings,healthcare,small,49,11.66,3,200,400,1700,3900,1300,own_partial,20,None,0.0629,0
+P-0121,Northstar Cloud Inc.,manufacturing,small,73,28.1,4,900,1100,500,4800,400,own_partial,28,None,0.0789,0
+P-0122,Blue Harbor Cloud LLC,logistics,micro,2,0.83,0,700,900,200,800,100,own_partial,40,None,0.0381,0
+P-0123,Cedar Cloud Co.,healthcare,mid,192,67.55,12,3400,3600,6500,27400,3100,own_primary,64,None,0.1957,0
+P-0124,Summit Cloud Group,manufacturing,micro,5,1.58,0,500,200,200,1100,300,competitor,47,Supplier Spotlight,0.0809,0
+P-0125,Ironwood Cloud Holdings,retail,small,37,7.87,7,500,1300,1700,12000,7500,own_partial,70,Spring Growth,0.2424,0
+P-0126,Brightline Cloud Inc.,hospitality,enterprise,2127,717.47,25,40700,27700,9400,47200,4100,none,49,Digital Push,0.7667,0
+P-0127,Atlas Cloud LLC,healthcare,mid,284,94.43,15,2100,6200,7200,27700,5500,competitor,58,None,0.4687,1
+P-0128,Harborview Cloud Co.,manufacturing,micro,8,2.81,0,700,300,100,1800,200,own_primary,41,None,0.0195,0
+P-0129,Maple Cloud Group,healthcare,small,51,20.86,5,400,600,2100,4300,2400,competitor,67,Digital Push,0.288,0
+P-0130,Redwood Cloud Holdings,healthcare,small,19,9.32,8,1000,700,3200,4400,2600,competitor,57,None,0.2533,0
+P-0131,Silverbrook Cloud Inc.,hospitality,mid,302,131.65,7,5600,8000,1600,18700,2400,own_partial,46,Digital Push,0.2421,0
+P-0132,Copper Cloud LLC,logistics,micro,8,1.53,0,1200,400,100,700,100,competitor,76,Supplier Spotlight,0.1494,1
+P-0133,Granite Cloud Co.,healthcare,small,14,6.6,14,400,600,2800,4400,1000,competitor,46,Spring Growth,0.2769,0
+P-0134,Juniper Cloud Group,manufacturing,enterprise,538,236.6,24,25400,15000,16800,128200,24800,competitor,49,None,0.6416,1
+P-0135,Lakeshore Cloud Holdings,manufacturing,mid,161,34.2,27,7300,1800,1800,17900,2800,none,38,Q4 Readiness,0.6187,1
+P-0136,Oakline Cloud Inc.,saas,small,33,9.87,3,200,1500,4400,200,5300,own_partial,53,Supplier Spotlight,0.2253,1
+P-0137,Pinecrest Cloud LLC,logistics,micro,4,0.65,4,1000,500,100,800,100,own_partial,24,None,0.0348,0
+P-0138,Riverstone Cloud Co.,healthcare,micro,2,0.7,3,100,300,600,1500,500,own_primary,34,None,0.0171,0
+P-0139,Clearwater Cloud Group,hospitality,mid,344,137.16,16,15300,25400,4000,41700,5100,own_partial,37,None,0.2964,0
+P-0140,Halcyon Cloud Holdings,retail,small,55,25.44,7,200,600,300,9500,1500,competitor,69,None,0.259,0
+P-0141,Northstar Systems Inc.,retail,small,31,9.35,2,800,1000,900,4400,6700,competitor,19,None,0.1394,0
+P-0142,Blue Harbor Systems LLC,healthcare,micro,4,1.11,2,200,300,500,1500,300,competitor,40,Q4 Readiness,0.071,0
+P-0143,Cedar Systems Co.,manufacturing,small,58,19.54,11,2000,900,700,6900,500,none,26,Spring Growth,0.2931,0
+P-0144,Summit Systems Group,hospitality,enterprise,862,424.54,27,17400,37200,3000,27000,2200,own_primary,54,Q4 Readiness,0.3378,1
+P-0145,Ironwood Systems Holdings,retail,enterprise,3314,1465.07,25,2200,7900,5500,76800,15500,own_primary,53,Digital Push,0.4799,1
+P-0146,Brightline Systems Inc.,retail,micro,2,0.43,7,100,200,100,700,200,none,42,Supplier Spotlight,0.0965,0
+P-0147,Atlas Systems LLC,saas,micro,8,1.96,1,0,300,700,0,600,own_primary,45,None,0.0269,0
+P-0148,Harborview Systems Co.,saas,small,55,11.71,0,200,1400,4100,500,2600,competitor,44,None,0.2353,0
+P-0149,Maple Systems Group,saas,mid,306,155.58,6,900,6300,9200,900,10400,competitor,93,None,0.6312,1
+P-0150,Redwood Systems Holdings,saas,micro,1,0.18,3,100,200,1700,200,1200,own_partial,23,None,0.0479,0
+P-0151,Silverbrook Systems Inc.,saas,mid,318,47.87,11,400,7400,19000,1000,11900,own_partial,27,Digital Push,0.3402,1
+P-0152,Copper Systems LLC,logistics,micro,5,1.4,4,1300,1200,500,1100,200,competitor,86,None,0.1789,0
+P-0153,Granite Systems Co.,saas,small,29,4.55,7,100,1100,3000,100,1900,own_primary,41,Fleet Refresh,0.1087,0
+P-0154,Juniper Systems Group,retail,small,64,15.94,5,500,1100,600,6100,2600,competitor,51,Q4 Readiness,0.2396,0
+P-0155,Lakeshore Systems Holdings,manufacturing,mid,377,101.07,12,6900,4300,3100,15900,4600,own_partial,38,Supplier Spotlight,0.2919,0
+P-0156,Oakline Systems Inc.,logistics,mid,351,113.39,9,26000,9900,3600,3800,2200,competitor,63,Q4 Readiness,0.6027,0
+P-0157,Pinecrest Systems LLC,logistics,micro,5,2.48,2,1000,300,200,400,100,none,63,Supplier Spotlight,0.1763,0
+P-0158,Riverstone Systems Co.,healthcare,mid,298,93.88,22,2700,4400,8700,55800,6200,own_partial,45,None,0.3546,0
+P-0159,Clearwater Systems Group,manufacturing,micro,3,1.25,1,100,100,100,1900,100,own_partial,33,Supplier Spotlight,0.0323,0
+P-0160,Halcyon Systems Holdings,logistics,small,37,16.55,11,6400,3400,600,2400,300,own_primary,44,None,0.1107,0
+P-0161,Northstar Retail Inc.,manufacturing,small,24,5.78,5,2700,1700,1200,8200,1100,competitor,73,Spring Growth,0.3562,0
+P-0162,Blue Harbor Retail LLC,hospitality,micro,8,2.76,7,500,900,200,1600,100,own_primary,38,Fleet Refresh,0.0246,0
+P-0163,Cedar Retail Co.,manufacturing,enterprise,1657,606.96,23,20400,12700,11800,79200,8000,own_primary,87,None,0.4894,1
+P-0164,Summit Retail Group,retail,small,61,14.18,7,300,1100,800,5500,3100,own_primary,38,Q4 Readiness,0.0751,0
+P-0165,Ironwood Retail Holdings,retail,small,49,12.83,12,500,1900,1100,10600,4800,own_partial,11,Fleet Refresh,0.1194,0
+P-0166,Brightline Retail Inc.,retail,small,26,9.4,0,500,1700,400,7200,2700,own_primary,59,None,0.0675,0
+P-0167,Atlas Retail LLC,hospitality,mid,146,60.48,13,11700,17900,1900,20100,2000,own_partial,38,None,0.2405,0
+P-0168,Harborview Retail Co.,saas,mid,361,114.26,17,1300,9400,19800,1400,18700,own_primary,60,None,0.3464,1
+P-0169,Maple Retail Group,healthcare,mid,244,119.79,13,800,2100,4600,32300,4100,own_partial,58,None,0.2899,1
+P-0170,Redwood Retail Holdings,retail,mid,355,76.24,14,500,2400,400,11000,2800,own_partial,56,None,0.2329,0
+P-0171,Silverbrook Retail Inc.,healthcare,enterprise,2147,695.3,27,18100,33000,126500,159800,38200,competitor,49,None,0.7302,1
+P-0172,Copper Retail LLC,manufacturing,micro,4,0.79,6,600,200,100,800,200,own_primary,55,None,0.0272,0
+P-0173,Granite Retail Co.,hospitality,enterprise,1840,403.29,21,31100,29700,7600,61900,10200,competitor,54,None,0.5903,0
+P-0174,Juniper Retail Group,manufacturing,micro,1,0.38,4,700,200,100,500,200,competitor,73,None,0.1086,0
+P-0175,Lakeshore Retail Holdings,manufacturing,small,10,2.81,3,2200,1600,1200,7700,1400,own_partial,20,Fleet Refresh,0.1031,0
+P-0176,Oakline Retail Inc.,healthcare,small,34,7.03,10,500,1300,2200,4400,2100,own_partial,55,None,0.1464,0
+P-0177,Pinecrest Retail LLC,saas,enterprise,452,109.53,17,2700,22400,44800,4200,26200,own_primary,50,Q4 Readiness,0.3744,1
+P-0178,Riverstone Retail Co.,healthcare,micro,6,0.92,4,100,400,600,1300,1200,own_partial,61,Fleet Refresh,0.0654,0
+P-0179,Clearwater Retail Group,saas,small,53,8.7,1,400,3400,7700,400,10400,own_partial,58,None,0.2257,0
+P-0180,Halcyon Retail Holdings,logistics,small,53,23.25,1,3700,2100,1000,2700,200,competitor,37,None,0.1895,0
+P-0181,Northstar Works Inc.,logistics,enterprise,2619,1045.96,39,52500,18100,9700,24900,4600,competitor,40,Q4 Readiness,0.7613,1
+P-0182,Blue Harbor Works LLC,saas,micro,1,0.2,8,0,1100,1800,100,700,competitor,25,None,0.1016,0
+P-0183,Cedar Works Co.,retail,small,51,17.96,11,100,800,300,7100,1400,competitor,39,None,0.1884,0
+P-0184,Summit Works Group,logistics,small,67,29.47,10,4100,1800,900,1200,600,none,47,None,0.3598,0
+P-0185,Ironwood Works Holdings,saas,micro,8,2.59,1,100,600,3000,200,1600,none,27,Q4 Readiness,0.1661,1
+P-0186,Brightline Works Inc.,manufacturing,small,43,9.24,9,1000,700,500,4900,700,own_primary,23,Supplier Spotlight,0.061,0
+P-0187,Atlas Works LLC,retail,mid,290,89.3,12,1600,10000,6400,61700,12900,own_primary,45,None,0.1892,0
+P-0188,Harborview Works Co.,healthcare,small,39,14.52,6,400,800,2400,2800,1300,own_primary,74,None,0.094,0
+P-0189,Maple Works Group,hospitality,mid,171,36.42,10,7700,10400,2400,9400,1100,own_partial,37,None,0.1925,0
+P-0190,Redwood Works Holdings,logistics,micro,6,2.02,0,1400,400,200,600,100,own_primary,31,None,0.0209,0
+P-0191,Silverbrook Works Inc.,retail,mid,301,132.85,11,1800,3900,2000,15400,7700,competitor,55,Supplier Spotlight,0.4573,0
+P-0192,Copper Works LLC,retail,small,13,6.21,6,900,1900,1400,8300,4000,competitor,76,None,0.3138,1
+P-0193,Granite Works Co.,manufacturing,micro,4,1.33,4,600,400,300,1600,200,own_partial,37,Spring Growth,0.0471,0
+P-0194,Juniper Works Group,healthcare,small,33,10.01,2,500,1600,2600,7700,1000,competitor,61,Supplier Spotlight,0.2554,1
+P-0195,Lakeshore Works Holdings,hospitality,small,11,3.11,9,2900,5500,2700,4500,800,own_partial,19,Q4 Readiness,0.1145,0
+P-0196,Oakline Works Inc.,logistics,small,75,18.94,11,5900,1500,1200,1900,400,none,34,Supplier Spotlight,0.393,1
+P-0197,Pinecrest Works LLC,healthcare,micro,5,1.14,4,100,100,300,1300,200,none,54,None,0.0933,0
+P-0198,Riverstone Works Co.,saas,micro,4,1.61,5,100,600,1800,100,2200,own_primary,27,Digital Push,0.0417,0
+P-0199,Clearwater Works Group,saas,enterprise,3188,1276.21,29,1600,39000,44100,3900,43200,competitor,57,None,0.823,0
+P-0200,Halcyon Works Holdings,saas,mid,283,83.82,15,2000,18200,36300,2300,40300,competitor,35,Fleet Refresh,0.6357,1
+P-0201,Northstar Manufacturing Inc.,saas,small,20,5.79,0,200,3600,6500,300,2800,own_partial,53,None,0.1766,0
+P-0202,Blue Harbor Manufacturing LLC,manufacturing,mid,247,88.94,3,5800,2700,2200,12200,2100,own_partial,30,Q4 Readiness,0.1903,0
+P-0203,Cedar Manufacturing Co.,manufacturing,small,25,5.46,1,1100,500,600,4800,500,competitor,60,None,0.1947,1
+P-0204,Summit Manufacturing Group,manufacturing,micro,8,2.74,0,300,200,100,1400,300,own_partial,48,Supplier Spotlight,0.0427,0
+P-0205,Ironwood Manufacturing Holdings,healthcare,mid,148,28.84,13,2300,5400,11600,28500,7600,competitor,37,Fleet Refresh,0.4334,0
+P-0206,Brightline Manufacturing Inc.,logistics,small,58,11.14,3,5200,1600,900,5500,200,own_partial,56,None,0.1639,0
+P-0207,Atlas Manufacturing LLC,logistics,small,50,19.34,17,6700,3200,1100,3100,500,competitor,73,Spring Growth,0.5188,1
+P-0208,Harborview Manufacturing Co.,saas,small,12,2.45,5,200,1200,5700,200,7000,own_partial,57,Fleet Refresh,0.2651,1
+P-0209,Maple Manufacturing Group,manufacturing,mid,159,48.53,16,10600,2000,2500,6500,2000,competitor,71,Supplier Spotlight,0.5935,1
+P-0210,Redwood Manufacturing Holdings,logistics,mid,400,79.47,16,13200,5200,6100,15100,2000,competitor,59,Spring Growth,0.6063,1
+P-0211,Silverbrook Manufacturing Inc.,saas,micro,2,0.53,4,100,500,800,100,700,competitor,82,Digital Push,0.2049,0
+P-0212,Copper Manufacturing LLC,healthcare,mid,356,75.36,18,900,2000,4700,16900,3700,competitor,59,Fleet Refresh,0.5058,1
+P-0213,Granite Manufacturing Co.,saas,mid,389,169.64,16,500,3900,13700,600,8900,competitor,76,Spring Growth,0.7068,1
+P-0214,Juniper Manufacturing Group,hospitality,small,18,4.54,9,5700,7700,1700,10900,1500,none,84,None,0.4794,1
+P-0215,Lakeshore Manufacturing Holdings,retail,mid,241,72.43,13,2000,4700,2900,21700,10200,competitor,75,None,0.516,1
+P-0216,Oakline Manufacturing Inc.,healthcare,small,41,10.87,5,400,900,4300,13300,900,own_primary,54,Supplier Spotlight,0.1006,1
+P-0217,Pinecrest Manufacturing LLC,hospitality,small,10,2.81,10,3400,4200,1600,7700,600,competitor,52,Fleet Refresh,0.2955,1
+P-0218,Riverstone Manufacturing Co.,saas,mid,326,92.82,14,1100,4900,9400,700,12000,competitor,80,None,0.6457,1
+P-0219,Clearwater Manufacturing Group,healthcare,small,74,13.66,6,800,2100,3500,7200,2100,none,73,Fleet Refresh,0.433,1
+P-0220,Halcyon Manufacturing Holdings,retail,small,21,6.76,9,200,600,600,5000,2300,own_primary,68,Fleet Refresh,0.1136,0
+P-0221,Northstar Partners Inc.,logistics,mid,132,24.16,15,21200,14500,2300,14800,1500,own_partial,47,Q4 Readiness,0.4105,1
+P-0222,Blue Harbor Partners LLC,manufacturing,micro,6,1.55,0,1200,300,400,2400,600,own_partial,57,None,0.0544,0
+P-0223,Cedar Partners Co.,retail,mid,370,139.53,15,2100,2900,1800,20600,8300,own_partial,58,Q4 Readiness,0.3597,0
+P-0224,Summit Partners Group,manufacturing,small,43,5.87,6,3200,1400,1300,11200,1200,none,54,None,0.3418,0
+P-0225,Ironwood Partners Holdings,manufacturing,micro,8,1.97,0,300,100,0,1300,100,own_partial,68,Supplier Spotlight,0.052,0
+P-0226,Brightline Partners Inc.,hospitality,mid,116,17.39,13,6800,17800,1300,12800,1500,own_primary,21,Digital Push,0.1258,0
+P-0227,Atlas Partners LLC,healthcare,enterprise,1170,385.7,26,8500,10400,40000,111100,19900,competitor,44,Supplier Spotlight,0.6655,0
+P-0228,Harborview Partners Co.,saas,micro,2,0.76,1,100,700,1100,100,1000,own_primary,45,Fleet Refresh,0.04,0
+P-0229,Maple Partners Group,logistics,small,21,9.76,10,7600,1100,1100,1800,700,own_primary,24,Spring Growth,0.1036,0
+P-0230,Redwood Partners Holdings,healthcare,small,61,23.39,7,500,800,3100,4800,1200,competitor,65,None,0.2558,0
+P-0231,Silverbrook Partners Inc.,hospitality,micro,3,0.53,0,500,600,300,500,100,own_primary,22,Q4 Readiness,0.0141,0
+P-0232,Copper Partners LLC,logistics,mid,317,111.12,6,7600,11000,2700,13600,1500,own_primary,34,None,0.133,0
+P-0233,Granite Partners Co.,manufacturing,micro,9,2.73,11,600,200,200,1600,200,own_partial,34,None,0.0445,1
+P-0234,Juniper Partners Group,hospitality,micro,9,1.49,0,500,800,200,1800,100,competitor,48,None,0.0599,0
+P-0235,Lakeshore Partners Holdings,healthcare,small,37,9.42,0,900,800,5200,7400,2300,competitor,44,None,0.1852,0
+P-0236,Oakline Partners Inc.,retail,mid,101,43.01,16,1000,4700,2200,28600,12200,own_partial,49,None,0.2966,1
+P-0237,Pinecrest Partners LLC,manufacturing,enterprise,3291,569.07,22,20500,7400,3500,68800,9200,none,48,None,0.6928,1
+P-0238,Riverstone Partners Co.,retail,small,49,12.2,16,300,1300,900,5000,3800,own_primary,62,Spring Growth,0.1447,0
+P-0239,Clearwater Partners Group,saas,micro,9,3.64,6,0,300,500,100,800,none,36,Supplier Spotlight,0.1485,0
+P-0240,Halcyon Partners Holdings,hospitality,mid,200,74.09,11,9200,8100,2100,20400,1200,own_primary,37,None,0.1272,0
+P-0241,Northstar Hospitality Inc.,saas,micro,8,2.38,7,100,400,1000,100,700,none,57,Spring Growth,0.2237,0
+P-0242,Blue Harbor Hospitality LLC,logistics,enterprise,2470,529.39,20,64500,49900,55200,66400,8000,own_partial,72,None,0.6469,1
+P-0243,Cedar Hospitality Co.,logistics,small,35,10.32,22,4500,1800,900,2300,200,own_partial,43,None,0.2278,0
+P-0244,Summit Hospitality Group,logistics,enterprise,2432,486.5,23,59100,28100,11500,66700,3200,competitor,29,None,0.6161,1
+P-0245,Ironwood Hospitality Holdings,logistics,small,65,10.19,2,6900,3000,2800,5700,900,none,32,None,0.2907,1
+P-0246,Brightline Hospitality Inc.,logistics,micro,3,0.8,5,2600,900,400,400,200,own_primary,44,None,0.0375,0
+P-0247,Atlas Hospitality LLC,retail,small,70,20.12,14,500,4300,1300,8400,7600,competitor,33,Fleet Refresh,0.2994,1
+P-0248,Harborview Hospitality Co.,healthcare,small,57,10.75,0,2300,3200,6300,13900,3300,own_primary,38,Spring Growth,0.081,0
+P-0249,Maple Hospitality Group,retail,small,26,8.23,10,200,400,700,4700,1200,competitor,76,Supplier Spotlight,0.3219,0
+P-0250,Redwood Hospitality Holdings,retail,small,64,19.57,7,300,500,600,3900,2300,own_primary,55,None,0.0714,0
+P-0251,Silverbrook Hospitality Inc.,saas,small,47,10.88,14,300,3600,5900,400,3400,competitor,39,None,0.345,0
+P-0252,Copper Hospitality LLC,healthcare,micro,4,0.93,7,200,200,600,1300,100,competitor,66,Fleet Refresh,0.1172,0
+P-0253,Granite Hospitality Co.,retail,small,54,15.22,7,300,1100,200,2300,2400,own_primary,49,None,0.0626,0
+P-0254,Juniper Hospitality Group,hospitality,small,64,21.94,8,1200,4800,900,6000,300,none,45,None,0.26,0
+P-0255,Lakeshore Hospitality Holdings,hospitality,mid,91,23.72,15,3500,9500,2700,28100,1600,competitor,47,None,0.3868,0
+P-0256,Oakline Hospitality Inc.,manufacturing,mid,218,92.16,16,6500,3800,3300,36800,4200,competitor,56,Supplier Spotlight,0.5595,1
+P-0257,Pinecrest Hospitality LLC,retail,mid,290,87.9,12,1300,4400,3200,28400,6400,none,45,None,0.4749,1
+P-0258,Riverstone Hospitality Co.,manufacturing,mid,265,74.39,4,5500,2600,1900,26600,4000,none,41,Q4 Readiness,0.4625,1
+P-0259,Clearwater Hospitality Group,manufacturing,micro,1,0.21,13,400,100,100,1500,300,competitor,71,None,0.1356,0
+P-0260,Halcyon Hospitality Holdings,healthcare,small,27,7.67,3,100,200,700,4100,600,own_primary,63,None,0.0581,0
+P-0261,Northstar Health Inc.,manufacturing,enterprise,2591,599.18,24,22000,11300,7000,63400,11200,none,68,Q4 Readiness,0.8143,1
+P-0262,Blue Harbor Health LLC,healthcare,enterprise,2655,1243.67,22,3300,10900,48000,63700,21200,none,46,None,0.7618,0
+P-0263,Cedar Health Co.,saas,enterprise,2177,399.79,33,1900,24900,54200,3400,20300,none,36,None,0.7479,1
+P-0264,Summit Health Group,manufacturing,enterprise,3173,1111.29,21,26300,6800,6400,98400,5400,competitor,66,Spring Growth,0.7798,1
+P-0265,Ironwood Health Holdings,logistics,small,71,25.2,11,8500,3700,1300,6000,1300,competitor,75,Supplier Spotlight,0.4982,1
+P-0266,Brightline Health Inc.,logistics,small,17,4.2,7,4900,4100,3900,5000,900,competitor,44,None,0.2838,0
+P-0267,Atlas Health LLC,hospitality,mid,120,25.5,12,17500,16200,1700,38400,3500,competitor,23,Spring Growth,0.3824,0
+P-0268,Harborview Health Co.,saas,micro,2,0.6,4,0,700,1400,100,500,competitor,69,Fleet Refresh,0.1834,0
+P-0269,Maple Health Group,hospitality,micro,6,3.01,6,800,300,100,1200,100,own_partial,25,None,0.0275,0
+P-0270,Redwood Health Holdings,hospitality,enterprise,1091,224.49,29,25300,40200,10400,37000,7400,competitor,40,None,0.5389,1
+P-0271,Silverbrook Health Inc.,saas,mid,169,64.69,15,800,4600,17900,900,12600,none,58,Fleet Refresh,0.7261,1
+P-0272,Copper Health LLC,logistics,small,43,13.63,8,7500,2100,1000,3500,700,competitor,59,Digital Push,0.3911,1
+P-0273,Granite Health Co.,retail,mid,253,77.97,15,1100,3000,1700,39400,6400,competitor,63,None,0.4848,1
+P-0274,Juniper Health Group,healthcare,mid,114,36.07,17,2000,3600,11800,38500,7000,competitor,22,None,0.3613,0
+P-0275,Lakeshore Health Holdings,manufacturing,small,14,2.68,2,3600,2400,2400,6200,1700,own_partial,23,Spring Growth,0.1159,0
+P-0276,Oakline Health Inc.,logistics,small,23,4.66,12,6800,1800,1500,4300,800,competitor,72,None,0.4185,0
+P-0277,Pinecrest Health LLC,healthcare,small,67,15.33,5,700,1300,2700,4400,1400,competitor,39,None,0.1748,0
+P-0278,Riverstone Health Co.,saas,small,11,3.0,13,200,900,3900,200,3300,competitor,32,Q4 Readiness,0.3346,1
+P-0279,Clearwater Health Group,healthcare,micro,9,1.81,6,100,600,1100,2700,600,own_primary,72,Supplier Spotlight,0.0497,1
+P-0280,Halcyon Health Holdings,manufacturing,small,58,18.5,4,2700,1500,1500,7700,1100,competitor,64,None,0.2727,0
+P-0281,Northstar Commerce Inc.,saas,small,42,12.11,0,200,2200,6600,300,2800,own_primary,81,Spring Growth,0.1861,0
+P-0282,Blue Harbor Commerce LLC,saas,small,42,11.57,2,200,3500,6900,700,8600,competitor,32,None,0.2622,0
+P-0283,Cedar Commerce Co.,logistics,enterprise,2514,888.59,36,58100,23600,17200,22800,4200,own_partial,57,None,0.6368,0
+P-0284,Summit Commerce Group,retail,small,21,4.4,12,400,800,1100,7800,4900,own_partial,19,None,0.1048,0
+P-0285,Ironwood Commerce Holdings,logistics,mid,348,83.62,13,18600,6800,1300,7900,2300,none,52,Digital Push,0.6478,1
+P-0286,Brightline Commerce Inc.,logistics,small,65,11.59,1,1600,1600,700,900,400,own_primary,28,None,0.0455,0
+P-0287,Atlas Commerce LLC,hospitality,mid,352,90.93,8,3400,6500,1300,14000,700,none,45,None,0.378,0
+P-0288,Harborview Commerce Co.,retail,enterprise,3182,438.57,21,2500,7800,7900,75100,28100,competitor,81,Digital Push,0.7351,1
+P-0289,Maple Commerce Group,hospitality,micro,2,0.63,6,300,600,100,1200,100,own_partial,30,Supplier Spotlight,0.0328,0
+P-0290,Redwood Commerce Holdings,logistics,small,29,5.64,1,3800,2200,800,2300,500,competitor,67,Digital Push,0.3199,1
+P-0291,Silverbrook Commerce Inc.,manufacturing,micro,7,2.52,0,700,200,300,2300,400,competitor,54,Q4 Readiness,0.1018,0
+P-0292,Copper Commerce LLC,retail,small,13,2.62,14,300,900,600,3900,2200,own_partial,53,Fleet Refresh,0.1775,0
+P-0293,Granite Commerce Co.,retail,small,17,3.86,0,500,2300,1000,6900,3300,competitor,83,Spring Growth,0.3249,0
+P-0294,Juniper Commerce Group,retail,mid,148,44.55,13,1400,6500,4200,28600,13500,none,60,None,0.5655,1
+P-0295,Lakeshore Commerce Holdings,saas,small,27,9.02,17,200,2400,4300,400,5900,competitor,77,Spring Growth,0.5717,0
+P-0296,Oakline Commerce Inc.,manufacturing,small,22,6.98,12,4600,1500,1600,13800,800,own_partial,26,None,0.1395,1
+P-0297,Pinecrest Commerce LLC,logistics,micro,5,1.76,0,1400,500,100,600,100,none,74,None,0.1717,1
+P-0298,Riverstone Commerce Co.,logistics,small,71,13.54,8,4900,1800,1600,4000,400,competitor,58,None,0.3151,1
+P-0299,Clearwater Commerce Group,healthcare,mid,300,75.09,13,1500,6200,15500,22000,3600,competitor,48,None,0.4235,0
+P-0300,Halcyon Commerce Holdings,healthcare,small,71,13.51,4,1200,2000,8200,12400,2700,competitor,43,Fleet Refresh,0.2703,0
+P-0301,Northstar Ventures Inc.,saas,mid,235,49.18,18,500,3900,14100,2200,14400,competitor,30,Supplier Spotlight,0.5544,0
+P-0302,Blue Harbor Ventures LLC,healthcare,small,72,23.56,6,400,400,1100,3600,700,own_partial,66,None,0.1257,1
+P-0303,Cedar Ventures Co.,healthcare,small,51,15.65,0,200,400,1500,4500,300,competitor,93,None,0.2531,0
+P-0304,Summit Ventures Group,logistics,small,68,27.12,1,3700,1800,400,2000,600,competitor,55,None,0.2339,0
+P-0305,Ironwood Ventures Holdings,saas,mid,306,62.04,18,800,3800,28200,1100,13200,own_primary,58,Supplier Spotlight,0.3976,0
+P-0306,Brightline Ventures Inc.,retail,small,68,24.0,11,300,1000,300,4800,4300,competitor,43,None,0.2209,0
+P-0307,Atlas Ventures LLC,hospitality,small,28,5.58,10,5400,10600,1100,7000,1600,none,57,Fleet Refresh,0.4322,1
+P-0308,Harborview Ventures Co.,logistics,mid,261,84.35,12,24200,8100,7700,10900,2000,competitor,47,None,0.5099,1
+P-0309,Maple Ventures Group,retail,small,72,18.54,15,200,1300,800,5300,5400,own_primary,47,None,0.0989,0
+P-0310,Redwood Ventures Holdings,healthcare,small,20,6.28,4,200,1100,1500,3800,700,none,46,None,0.2162,0
+P-0311,Silverbrook Ventures Inc.,hospitality,enterprise,1442,502.61,26,34300,40300,7300,59600,4500,none,70,None,0.767,1
+P-0312,Copper Ventures LLC,retail,mid,153,38.91,22,3700,6700,8000,39100,16500,none,45,None,0.6122,1
+P-0313,Granite Ventures Co.,healthcare,micro,8,2.75,2,0,100,500,900,100,competitor,37,Q4 Readiness,0.0569,0
+P-0314,Juniper Ventures Group,saas,mid,132,26.23,12,700,18900,13400,800,6100,own_primary,12,Spring Growth,0.1738,0
+P-0315,Lakeshore Ventures Holdings,saas,mid,356,92.09,19,600,4300,9700,1300,16500,own_primary,46,Supplier Spotlight,0.3245,0
+P-0316,Oakline Ventures Inc.,logistics,small,49,11.06,14,5400,2500,400,1600,300,own_primary,27,None,0.0896,0
+P-0317,Pinecrest Ventures LLC,manufacturing,micro,9,3.13,2,700,400,200,2200,200,own_partial,35,None,0.0358,0
+P-0318,Riverstone Ventures Co.,healthcare,enterprise,1006,423.34,18,3500,6700,20700,33500,5200,competitor,68,None,0.5794,1
+P-0319,Clearwater Ventures Group,healthcare,mid,110,36.59,18,1000,3000,4500,15800,1800,own_primary,49,Supplier Spotlight,0.1941,0
+P-0320,Halcyon Ventures Holdings,healthcare,small,71,17.36,4,800,1400,2300,6800,1500,own_partial,30,Spring Growth,0.1075,0
+P-0321,Northstar Industries Inc.,saas,small,71,16.59,6,300,2900,6800,1000,8600,own_partial,42,Q4 Readiness,0.2415,1
+P-0322,Blue Harbor Industries LLC,logistics,small,27,5.21,0,3600,1300,700,3000,200,competitor,51,None,0.2129,0
+P-0323,Cedar Industries Co.,healthcare,small,40,17.88,12,800,2600,1700,7900,2700,competitor,54,None,0.2716,0
+P-0324,Summit Industries Group,healthcare,enterprise,2478,435.85,29,9400,17900,33400,92700,31900,none,87,Digital Push,0.8557,0
+P-0325,Ironwood Industries Holdings,manufacturing,micro,7,2.58,1,400,300,100,1800,200,own_primary,67,Supplier Spotlight,0.0349,0
+P-0326,Brightline Industries Inc.,retail,micro,3,1.16,6,200,700,300,3200,2500,own_primary,42,None,0.0294,0
+P-0327,Atlas Industries LLC,manufacturing,enterprise,3013,707.47,22,13400,13400,8100,78600,6400,competitor,72,Fleet Refresh,0.7532,1
+P-0328,Harborview Industries Co.,retail,small,37,8.86,6,300,800,800,8000,2100,own_primary,74,None,0.0994,0
+P-0329,Maple Industries Group,manufacturing,small,50,14.83,5,5100,2400,1700,8500,1300,none,47,Spring Growth,0.3777,0
+P-0330,Redwood Industries Holdings,retail,enterprise,2992,781.0,27,6300,20600,8500,100900,55100,competitor,5,Spring Growth,0.5725,1
+P-0331,Silverbrook Industries Inc.,manufacturing,small,52,15.85,11,2800,500,600,7600,600,own_primary,49,None,0.0925,0
+P-0332,Copper Industries LLC,hospitality,small,67,21.21,5,2900,3700,700,4800,500,own_partial,26,None,0.0831,0
+P-0333,Granite Industries Co.,logistics,micro,7,1.42,3,1200,300,200,200,100,none,52,Supplier Spotlight,0.1641,0
+P-0334,Juniper Industries Group,saas,small,56,13.06,0,400,1800,10200,300,2300,own_partial,76,None,0.2555,0
+P-0335,Lakeshore Industries Holdings,hospitality,mid,132,31.6,20,3500,14000,2100,16200,2800,none,75,None,0.6259,1
+P-0336,Oakline Industries Inc.,saas,mid,278,69.52,16,1000,11100,25500,1400,23900,competitor,70,Q4 Readiness,0.7301,1
+P-0337,Pinecrest Industries LLC,saas,mid,288,107.15,11,800,10200,34800,1700,9700,competitor,77,None,0.6717,1
+P-0338,Riverstone Industries Co.,hospitality,micro,5,1.08,1,600,800,100,1200,100,competitor,45,None,0.0574,0
+P-0339,Clearwater Industries Group,logistics,micro,2,0.42,0,700,200,200,300,100,own_partial,45,None,0.0385,0
+P-0340,Halcyon Industries Holdings,manufacturing,mid,245,52.81,19,13600,2900,4500,32600,2800,competitor,69,None,0.5958,0
+P-0341,Northstar Group Inc.,saas,mid,102,21.86,17,400,3100,10200,1200,10400,competitor,54,Fleet Refresh,0.6095,1
+P-0342,Blue Harbor Group LLC,logistics,enterprise,417,154.88,14,78300,33700,15900,66900,10000,competitor,91,Q4 Readiness,0.7862,0
+P-0343,Cedar Group Co.,hospitality,small,56,11.24,5,2100,3100,500,3600,400,own_partial,41,None,0.0944,0
+P-0344,Summit Group Group,manufacturing,small,13,6.01,0,1500,800,300,3800,300,own_partial,50,None,0.0946,0
+P-0345,Ironwood Group Holdings,saas,mid,130,43.61,17,600,14600,22000,1700,13100,own_partial,54,Supplier Spotlight,0.5095,0
+P-0346,Brightline Group Inc.,healthcare,small,49,25.91,1,400,500,2100,3300,2200,own_primary,78,None,0.0877,1
+P-0347,Atlas Group LLC,manufacturing,micro,3,0.88,6,300,200,100,900,200,none,31,None,0.0783,0
+P-0348,Harborview Group Co.,manufacturing,mid,371,81.02,18,12200,4500,1900,16900,3200,own_partial,56,Spring Growth,0.4173,1
+P-0349,Maple Group Group,saas,micro,9,3.77,0,100,800,2300,200,1900,own_partial,32,None,0.0561,0
+P-0350,Redwood Group Holdings,retail,micro,3,1.41,5,300,500,300,2900,2000,competitor,39,None,0.0835,0
+P-0351,Silverbrook Group Inc.,retail,small,60,25.66,8,500,1100,800,7900,6000,competitor,66,None,0.298,0
+P-0352,Copper Group LLC,manufacturing,small,69,17.28,8,2600,900,800,12200,800,own_primary,65,None,0.1134,0
+P-0353,Granite Group Co.,healthcare,mid,240,75.36,12,2300,5000,3500,28400,3000,none,39,None,0.4351,0
+P-0354,Juniper Group Group,manufacturing,mid,195,53.07,13,7200,2700,9300,21800,1600,own_primary,36,Fleet Refresh,0.1922,0
+P-0355,Lakeshore Group Holdings,healthcare,small,48,10.82,4,500,1000,2000,5500,1300,own_primary,31,None,0.0476,0
+P-0356,Oakline Group Inc.,logistics,micro,7,1.62,3,1900,500,200,1600,100,competitor,75,Digital Push,0.1833,0
+P-0357,Pinecrest Group LLC,healthcare,small,10,2.57,13,300,800,1500,7000,2200,competitor,81,Q4 Readiness,0.3978,0
+P-0358,Riverstone Group Co.,healthcare,small,56,12.25,16,500,800,3500,6300,2400,own_primary,18,None,0.0657,0
+P-0359,Clearwater Group Group,hospitality,small,15,3.04,7,1800,1300,300,5700,500,own_partial,24,None,0.0751,0
+P-0360,Halcyon Group Holdings,healthcare,small,27,12.72,9,400,500,800,4400,1100,own_partial,43,Digital Push,0.1237,0
+P-0361,Northstar Collective Inc.,retail,mid,129,35.66,13,1000,3600,3200,25300,13700,competitor,69,Q4 Readiness,0.5518,1
+P-0362,Blue Harbor Collective LLC,saas,enterprise,2242,618.5,28,3000,55900,43700,2700,55600,own_partial,51,Spring Growth,0.6806,1
+P-0363,Cedar Collective Co.,retail,mid,287,112.87,5,1600,3600,3700,22200,6500,competitor,31,Fleet Refresh,0.325,0
+P-0364,Summit Collective Group,retail,micro,8,3.06,2,100,300,300,2800,600,competitor,61,None,0.0873,1
+P-0365,Ironwood Collective Holdings,healthcare,mid,196,64.27,13,1100,3700,4900,14100,2200,own_partial,68,Digital Push,0.3397,0
+P-0366,Brightline Collective Inc.,saas,small,28,10.87,10,100,2700,3800,300,2800,own_partial,58,Spring Growth,0.2665,0
+P-0367,Atlas Collective LLC,logistics,mid,395,135.15,15,15300,2700,1700,4700,900,own_primary,31,None,0.1785,0
+P-0368,Harborview Collective Co.,hospitality,small,17,5.66,5,1400,1900,300,1500,200,competitor,69,None,0.2041,0
+P-0369,Maple Collective Group,saas,small,33,8.53,0,200,800,3100,200,2100,own_primary,41,None,0.0727,0
+P-0370,Redwood Collective Holdings,logistics,mid,319,89.28,14,27200,13200,2300,14300,2300,competitor,63,Digital Push,0.6427,0
+P-0371,Silverbrook Collective Inc.,saas,small,26,7.55,4,200,3900,12000,400,7300,own_partial,72,Supplier Spotlight,0.3428,1
+P-0372,Copper Collective LLC,manufacturing,small,26,7.0,5,1800,1100,800,6500,800,own_primary,47,Fleet Refresh,0.0866,1
+P-0373,Granite Collective Co.,manufacturing,small,38,15.01,12,3800,1300,600,7500,500,own_primary,52,None,0.1057,0
+P-0374,Juniper Collective Group,saas,small,34,13.21,4,300,1000,3300,500,6700,competitor,57,None,0.3264,0
+P-0375,Lakeshore Collective Holdings,saas,mid,234,86.47,16,600,2500,16800,700,5500,own_primary,63,Supplier Spotlight,0.3558,0
+P-0376,Oakline Collective Inc.,retail,small,39,10.18,12,500,1100,1100,6000,3000,own_partial,26,Fleet Refresh,0.1304,0
+P-0377,Pinecrest Collective LLC,logistics,micro,5,1.67,3,900,400,300,800,100,own_partial,87,Supplier Spotlight,0.1074,0
+P-0378,Riverstone Collective Co.,saas,enterprise,1271,534.17,18,1400,18600,59400,2900,40700,none,51,None,0.7728,1
+P-0379,Clearwater Collective Group,manufacturing,small,66,32.92,2,3100,800,1200,9000,1500,own_primary,35,None,0.062,0
+P-0380,Halcyon Collective Holdings,manufacturing,small,58,12.65,9,2600,1100,2100,7500,800,competitor,58,None,0.2882,1
+P-0381,Northstar Dynamics Inc.,healthcare,micro,8,1.25,0,400,500,1000,2100,500,own_primary,5,Digital Push,0.0142,0
+P-0382,Blue Harbor Dynamics LLC,manufacturing,enterprise,1037,238.11,24,14000,9300,5000,44300,3300,none,41,None,0.6192,1
+P-0383,Cedar Dynamics Co.,saas,small,22,5.74,7,200,2800,4800,400,3700,own_partial,36,Fleet Refresh,0.1994,0
+P-0384,Summit Dynamics Group,retail,small,47,17.99,7,100,500,700,5800,2600,competitor,97,Digital Push,0.4028,0
+P-0385,Ironwood Dynamics Holdings,retail,small,40,10.09,5,500,1200,1400,9600,3000,competitor,76,None,0.2963,0
+P-0386,Brightline Dynamics Inc.,hospitality,micro,7,2.75,0,900,800,200,2000,100,competitor,90,None,0.1201,1
+P-0387,Atlas Dynamics LLC,hospitality,micro,2,0.63,7,600,800,300,1500,100,competitor,72,None,0.1091,0
+P-0388,Harborview Dynamics Co.,manufacturing,mid,332,82.94,15,17800,7400,7000,31600,5600,competitor,56,Digital Push,0.5939,1
+P-0389,Maple Dynamics Group,healthcare,small,53,17.2,9,1000,1300,4200,6200,1100,own_primary,70,None,0.1141,0
+P-0390,Redwood Dynamics Holdings,saas,mid,139,47.8,22,3100,17300,62600,3200,27600,own_partial,90,None,0.7082,1
+P-0391,Silverbrook Dynamics Inc.,manufacturing,micro,7,2.13,1,200,100,200,1000,200,own_partial,47,None,0.0324,0
+P-0392,Copper Dynamics LLC,manufacturing,enterprise,3497,914.06,32,13300,7300,6600,95200,15000,own_partial,42,None,0.5092,1
+P-0393,Granite Dynamics Co.,retail,small,32,8.19,8,200,1700,500,6300,2800,own_primary,24,Fleet Refresh,0.0623,0
+P-0394,Juniper Dynamics Group,healthcare,mid,394,144.8,24,2500,4000,10300,20600,5500,own_partial,12,Spring Growth,0.2844,0
+P-0395,Lakeshore Dynamics Holdings,manufacturing,micro,8,2.44,0,700,200,200,1300,200,competitor,59,None,0.0823,0
+P-0396,Oakline Dynamics Inc.,hospitality,micro,6,1.32,0,500,500,300,1200,100,competitor,55,None,0.064,0
+P-0397,Pinecrest Dynamics LLC,healthcare,enterprise,1894,473.85,25,5300,23600,42900,69300,23200,own_primary,65,None,0.4028,0
+P-0398,Riverstone Dynamics Co.,logistics,small,26,5.09,6,7800,2300,1000,3400,300,own_partial,66,Q4 Readiness,0.2628,0
+P-0399,Clearwater Dynamics Group,manufacturing,small,27,11.56,9,1100,500,400,3900,600,own_partial,54,Q4 Readiness,0.1574,0
+P-0400,Halcyon Dynamics Holdings,manufacturing,small,59,29.39,0,3800,2300,1400,8000,2000,none,58,Digital Push,0.3694,0
+P-0401,Northstar Freight Inc.,saas,mid,264,88.91,6,1700,13100,48100,2200,26100,own_partial,23,Digital Push,0.3589,1
+P-0402,Blue Harbor Freight LLC,manufacturing,small,60,11.53,8,2100,400,300,4500,500,competitor,50,None,0.2189,1
+P-0403,Cedar Freight Co.,manufacturing,micro,9,3.5,10,1400,500,100,2000,300,none,26,None,0.1151,0
+P-0404,Summit Freight Group,saas,small,28,8.74,5,100,1300,3600,200,4900,own_primary,75,None,0.1564,0
+P-0405,Ironwood Freight Holdings,hospitality,small,43,10.58,6,3500,9400,1800,12600,1000,competitor,78,Supplier Spotlight,0.3853,0
+P-0406,Brightline Freight Inc.,retail,small,25,6.95,10,400,1000,900,6400,5700,competitor,81,None,0.358,1
+P-0407,Atlas Freight LLC,manufacturing,mid,93,38.4,6,6400,1400,1500,11600,1600,none,49,Supplier Spotlight,0.4775,0
+P-0408,Harborview Freight Co.,healthcare,mid,106,37.04,16,2200,2800,12000,34700,5100,competitor,65,Spring Growth,0.5684,0
+P-0409,Maple Freight Group,hospitality,small,53,15.84,3,2200,3800,800,4900,500,own_partial,52,None,0.1101,0
+P-0410,Redwood Freight Holdings,logistics,mid,118,30.37,20,31500,7500,5800,13400,4100,competitor,92,None,0.7461,1
+P-0411,Silverbrook Freight Inc.,healthcare,small,63,19.22,9,500,1400,8000,5400,3000,own_partial,16,None,0.104,0
+P-0412,Copper Freight LLC,healthcare,micro,6,2.55,2,100,300,400,2200,200,competitor,72,Q4 Readiness,0.1115,0
+P-0413,Granite Freight Co.,manufacturing,enterprise,1482,607.37,20,40300,36200,15600,88500,10900,competitor,62,None,0.6994,0
+P-0414,Juniper Freight Group,healthcare,small,28,6.9,8,1200,1500,2600,9000,2900,none,47,None,0.3052,1
+P-0415,Lakeshore Freight Holdings,retail,micro,8,2.24,10,100,1300,200,2500,900,competitor,36,None,0.0842,0
+P-0416,Oakline Freight Inc.,logistics,mid,207,78.27,22,17900,6700,3100,9000,1100,own_primary,51,None,0.2862,0
+P-0417,Pinecrest Freight LLC,manufacturing,mid,89,36.0,13,7400,1800,900,20900,1400,competitor,37,None,0.3629,1
+P-0418,Riverstone Freight Co.,logistics,micro,9,2.33,0,1500,900,200,700,100,none,49,Supplier Spotlight,0.1542,0
+P-0419,Clearwater Freight Group,manufacturing,small,24,6.76,9,2200,700,900,6600,800,own_partial,30,None,0.1107,0
+P-0420,Halcyon Freight Holdings,saas,micro,9,2.23,4,0,400,1000,0,600,competitor,19,None,0.0699,0
+P-0421,Northstar Supply Inc.,healthcare,mid,192,54.41,16,4600,7800,30300,45100,22700,own_primary,19,None,0.1675,0
+P-0422,Blue Harbor Supply LLC,hospitality,mid,260,41.89,10,10500,26100,2400,21700,2500,none,49,None,0.4872,1
+P-0423,Cedar Supply Co.,retail,micro,3,1.15,0,300,900,300,2700,2400,competitor,68,None,0.1128,0
+P-0424,Summit Supply Group,retail,small,55,8.38,2,300,700,400,5600,2000,own_partial,5,Q4 Readiness,0.0621,1
+P-0425,Ironwood Supply Holdings,manufacturing,small,25,8.73,11,2500,1300,700,9100,1400,own_partial,8,Q4 Readiness,0.1123,0
+P-0426,Brightline Supply Inc.,manufacturing,mid,223,71.88,5,14800,3800,5400,48900,6400,own_partial,31,Fleet Refresh,0.2652,0
+P-0427,Atlas Supply LLC,saas,mid,246,80.79,8,400,9700,8500,1100,9200,competitor,60,None,0.5049,0
+P-0428,Harborview Supply Co.,manufacturing,mid,234,47.34,18,9300,1900,1800,13800,1800,own_partial,61,Digital Push,0.4077,1
+P-0429,Maple Supply Group,retail,mid,184,83.98,6,5800,11700,13400,42700,34700,competitor,71,None,0.5348,1
+P-0430,Redwood Supply Holdings,healthcare,small,55,22.79,3,400,500,1100,2400,900,competitor,69,None,0.2013,0
+P-0431,Silverbrook Supply Inc.,hospitality,mid,86,34.09,3,20500,28700,10700,82300,5000,competitor,29,None,0.3262,0
+P-0432,Copper Supply LLC,retail,enterprise,3405,1144.05,22,5400,26700,19800,101200,38500,none,60,Q4 Readiness,0.8342,1
+P-0433,Granite Supply Co.,saas,micro,9,2.08,0,100,200,800,0,1100,own_primary,35,None,0.0254,0
+P-0434,Juniper Supply Group,logistics,mid,297,78.62,17,26700,7000,5800,14500,2900,competitor,45,None,0.5481,1
+P-0435,Lakeshore Supply Holdings,retail,small,16,5.26,9,200,1800,800,5600,1800,competitor,76,Fleet Refresh,0.3406,0
+P-0436,Oakline Supply Inc.,retail,mid,256,111.96,14,900,2700,1500,16300,7800,competitor,46,None,0.3829,0
+P-0437,Pinecrest Supply LLC,logistics,mid,355,74.54,19,22800,12700,2100,11700,1400,competitor,78,Fleet Refresh,0.7184,1
+P-0438,Riverstone Supply Co.,hospitality,micro,8,1.63,0,500,1200,100,900,200,own_primary,33,Fleet Refresh,0.0176,0
+P-0439,Clearwater Supply Group,retail,mid,329,130.73,14,1200,3500,3600,14300,7400,own_primary,67,None,0.2106,0
+P-0440,Halcyon Supply Holdings,manufacturing,micro,8,3.31,6,200,100,100,900,100,competitor,49,None,0.0662,0
+P-0441,Northstar Logistics Inc.,retail,enterprise,1927,752.86,25,4400,8500,7900,131500,37700,own_primary,33,None,0.3164,0
+P-0442,Blue Harbor Logistics LLC,healthcare,micro,4,1.42,1,100,100,800,1700,400,own_partial,39,Fleet Refresh,0.0391,0
+P-0443,Cedar Logistics Co.,manufacturing,mid,160,45.11,10,5000,2500,2000,18900,1400,own_partial,44,None,0.2277,0
+P-0444,Summit Logistics Group,hospitality,enterprise,952,446.84,30,32400,69300,10700,104100,5600,none,62,Supplier Spotlight,0.7941,1
+P-0445,Ironwood Logistics Holdings,logistics,mid,109,29.31,8,11300,4000,2100,9200,1500,competitor,58,Supplier Spotlight,0.4988,0
+P-0446,Brightline Logistics Inc.,logistics,small,62,19.8,9,12400,2800,3300,5800,400,competitor,69,Fleet Refresh,0.4858,0
+P-0447,Atlas Logistics LLC,retail,mid,226,89.93,4,2000,7600,6600,26700,12500,own_primary,47,Fleet Refresh,0.1692,0
+P-0448,Harborview Logistics Co.,manufacturing,mid,279,107.0,17,7900,5000,5100,31400,5200,competitor,75,None,0.5995,0
+P-0449,Maple Logistics Group,logistics,small,59,22.92,4,4500,1000,800,3600,500,own_primary,33,Spring Growth,0.0844,0
+P-0450,Redwood Logistics Holdings,saas,small,59,25.58,11,200,800,3000,100,2400,own_partial,40,None,0.1738,0
+P-0451,Silverbrook Logistics Inc.,hospitality,small,61,30.48,7,800,700,300,2200,800,own_partial,80,Q4 Readiness,0.1718,0
+P-0452,Copper Logistics LLC,retail,micro,4,0.86,3,0,200,100,700,400,own_primary,40,None,0.0147,0
+P-0453,Granite Logistics Co.,retail,enterprise,2819,470.13,18,5300,16700,16700,96500,42800,competitor,59,None,0.6257,0
+P-0454,Juniper Logistics Group,saas,small,43,17.3,11,400,4800,7100,600,8000,competitor,73,None,0.4865,1
+P-0455,Lakeshore Logistics Holdings,saas,micro,1,0.16,3,100,600,1000,200,900,competitor,62,Q4 Readiness,0.1628,0
+P-0456,Oakline Logistics Inc.,hospitality,enterprise,2685,814.36,17,33700,57300,24700,69900,9700,competitor,97,None,0.775,1
+P-0457,Pinecrest Logistics LLC,saas,small,73,13.5,11,400,2400,7400,500,4800,own_primary,30,None,0.1148,0
+P-0458,Riverstone Logistics Co.,logistics,micro,2,0.64,0,800,500,200,200,100,competitor,57,Spring Growth,0.1067,0
+P-0459,Clearwater Logistics Group,logistics,enterprise,707,272.95,21,131900,19100,12200,33500,4700,own_primary,52,Q4 Readiness,0.4683,0
+P-0460,Halcyon Logistics Holdings,logistics,small,72,32.11,12,4300,2300,700,1800,400,competitor,39,None,0.2684,0
+P-0461,Northstar Foods Inc.,saas,small,15,2.19,6,200,1100,2600,400,3500,own_partial,54,None,0.1838,0
+P-0462,Blue Harbor Foods LLC,retail,small,15,5.46,10,500,1700,1100,7200,3500,own_primary,28,Fleet Refresh,0.0768,0
+P-0463,Cedar Foods Co.,healthcare,mid,292,67.69,25,700,1700,3200,18900,2500,none,36,Q4 Readiness,0.5529,0
+P-0464,Summit Foods Group,saas,small,53,19.03,5,500,3100,10100,1200,7000,own_partial,42,Digital Push,0.2447,1
+P-0465,Ironwood Foods Holdings,hospitality,small,16,4.63,11,3700,4700,1700,6000,800,own_primary,35,None,0.0731,0
+P-0466,Brightline Foods Inc.,saas,enterprise,2816,450.19,22,5900,67000,93200,8900,108900,none,44,None,0.8111,1
+P-0467,Atlas Foods LLC,retail,mid,288,60.51,11,1900,3900,2900,29800,13600,competitor,44,Q4 Readiness,0.4447,1
+P-0468,Harborview Foods Co.,manufacturing,small,50,12.18,13,1700,300,300,3200,1000,competitor,36,Q4 Readiness,0.2437,0
+P-0469,Maple Foods Group,manufacturing,small,24,5.58,0,3800,600,700,7300,1200,competitor,51,Spring Growth,0.2477,0
+P-0470,Redwood Foods Holdings,retail,mid,128,37.81,12,900,3300,1700,17500,9800,own_partial,60,None,0.2812,0
+P-0471,Silverbrook Foods Inc.,manufacturing,micro,2,0.65,3,400,300,300,2300,200,competitor,50,Supplier Spotlight,0.0981,0
+P-0472,Copper Foods LLC,healthcare,small,35,16.3,14,600,2000,4200,9000,1500,none,61,None,0.4047,1
+P-0473,Granite Foods Co.,logistics,mid,389,138.73,12,22000,6100,3600,14600,3500,none,65,Supplier Spotlight,0.7091,1
+P-0474,Juniper Foods Group,manufacturing,micro,1,0.29,9,1000,400,400,1900,200,competitor,57,None,0.1198,0
+P-0475,Lakeshore Foods Holdings,hospitality,small,59,22.52,8,1300,1300,300,4200,200,own_primary,37,None,0.0494,0
+P-0476,Oakline Foods Inc.,healthcare,small,53,15.79,9,300,400,2000,4600,500,competitor,37,Digital Push,0.2023,0
+P-0477,Pinecrest Foods LLC,retail,mid,364,114.16,9,1000,5000,1500,22700,10800,competitor,63,None,0.4323,1
+P-0478,Riverstone Foods Co.,saas,micro,3,0.95,1,100,1000,2600,100,1100,none,71,Fleet Refresh,0.2752,1
+P-0479,Clearwater Foods Group,manufacturing,mid,351,122.61,15,13500,7300,6400,24400,4400,none,70,Fleet Refresh,0.7151,1
+P-0480,Halcyon Foods Holdings,saas,enterprise,2061,621.47,29,1800,30900,34400,5800,62500,own_primary,5,None,0.3018,0
+P-0481,Northstar Clinics Inc.,healthcare,micro,7,1.77,2,100,200,600,1900,300,own_primary,12,Fleet Refresh,0.0143,0
+P-0482,Blue Harbor Clinics LLC,logistics,small,56,18.47,11,5600,2500,600,3100,500,none,50,Digital Push,0.4489,1
+P-0483,Cedar Clinics Co.,hospitality,micro,3,0.8,0,300,300,100,700,100,none,65,None,0.0873,0
+P-0484,Summit Clinics Group,hospitality,mid,318,97.88,7,4500,6000,1500,20200,700,own_primary,52,Digital Push,0.1513,0
+P-0485,Ironwood Clinics Holdings,logistics,mid,224,69.97,11,13900,8200,3300,6100,900,own_primary,9,Fleet Refresh,0.1399,0
+P-0486,Brightline Clinics Inc.,hospitality,micro,3,0.95,4,500,400,200,900,100,competitor,46,None,0.0606,0
+P-0487,Atlas Clinics LLC,hospitality,small,27,5.81,11,1600,3600,400,5900,300,competitor,82,None,0.3184,0
+P-0488,Harborview Clinics Co.,logistics,micro,1,0.22,0,1000,700,400,1100,100,own_primary,20,None,0.0171,0
+P-0489,Maple Clinics Group,hospitality,small,42,13.08,8,1500,3300,900,4200,300,competitor,57,None,0.2179,1
+P-0490,Redwood Clinics Holdings,saas,mid,117,20.86,0,300,3300,9500,600,8900,competitor,64,Fleet Refresh,0.4935,0
+P-0491,Silverbrook Clinics Inc.,healthcare,enterprise,1748,431.7,28,4400,3100,15000,67000,9900,own_primary,12,None,0.182,0
+P-0492,Copper Clinics LLC,logistics,small,43,12.29,8,2500,1700,600,1300,300,own_partial,57,Q4 Readiness,0.1931,0
+P-0493,Granite Clinics Co.,hospitality,small,13,6.11,8,2900,3700,1000,4700,300,own_primary,39,None,0.0635,0
+P-0494,Juniper Clinics Group,saas,small,36,12.4,4,200,900,3000,500,2400,own_primary,35,Digital Push,0.0936,0
+P-0495,Lakeshore Clinics Holdings,logistics,mid,188,78.59,9,16300,4200,1700,5000,1200,own_primary,43,Digital Push,0.2096,0
+P-0496,Oakline Clinics Inc.,healthcare,micro,1,0.36,3,100,100,400,500,200,competitor,80,None,0.0909,0
+P-0497,Pinecrest Clinics LLC,saas,mid,361,94.37,15,900,6900,14500,1300,13100,none,48,None,0.6412,1
+P-0498,Riverstone Clinics Co.,manufacturing,enterprise,2581,1051.66,26,19400,8400,6200,49300,5900,competitor,62,None,0.7259,1
+P-0499,Clearwater Clinics Group,retail,small,31,9.86,9,100,2000,800,7100,2100,competitor,53,None,0.2311,0
+P-0500,Halcyon Clinics Holdings,healthcare,mid,77,32.48,16,800,2400,9800,24000,3400,competitor,85,None,0.5646,1

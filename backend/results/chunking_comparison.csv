@@ -1,0 +1,3 @@
+chunking,chunks,avg_tokens,min_tokens,max_tokens,avg_chars,recall@1,recall@5,recall@10,mrr,p50_ms,cost_note
+fixed,123,123.3,37,197,612.5,0.8718,1.0,1.0,0.9359,1452.71,all-MiniLM-L6-v2 embedding cost is one-time at index build; query latency shown
+semantic,362,44.5,16,89,223.1,0.9231,1.0,1.0,0.9615,489.15,all-MiniLM-L6-v2 embedding cost is one-time at index build; query latency shown

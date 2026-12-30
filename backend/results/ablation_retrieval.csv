@@ -1,0 +1,7 @@
+config,chunking,mode,chunks,reranker_used,recall@1,recall@5,recall@10,mrr,p50_ms,p95_ms,mean_ms
+semantic_dense,semantic,dense,362,False,0.9487,1.0,1.0,0.9679,31.74,49.7,34.32
+semantic_hybrid,semantic,hybrid,362,False,0.9231,1.0,1.0,0.9573,33.63,49.34,35.18
+semantic_hybrid_rerank,semantic,hybrid_rerank,362,True,0.9231,1.0,1.0,0.9615,489.15,603.11,479.92
+fixed_dense,fixed,dense,123,False,0.8462,1.0,1.0,0.9188,28.36,40.71,30.01
+fixed_hybrid,fixed,hybrid,123,False,0.7436,1.0,1.0,0.8718,31.81,45.35,33.16
+fixed_hybrid_rerank,fixed,hybrid_rerank,123,True,0.8718,1.0,1.0,0.9359,1452.71,1743.74,1414.41

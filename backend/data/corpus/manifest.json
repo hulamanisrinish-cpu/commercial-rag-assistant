@@ -1,0 +1,1506 @@
+{
+  "seed": 42,
+  "count": 100,
+  "documents": [
+    {
+      "id": "offer-001",
+      "title": "Logistics Fuel Cashback Card",
+      "doc_type": "offer",
+      "summary": "A no-fee fuel card for small logistics firms with 4% cashback on fuel up to $40,000 monthly and 1.25% on other purchases.",
+      "file": "offer-001.md",
+      "metadata": {
+        "industry": "logistics",
+        "spend_category": "fuel",
+        "company_size": "small",
+        "offer_type": "fuel",
+        "eligibility": "standard"
+      },
+      "word_count": 276
+    },
+    {
+      "id": "offer-002",
+      "title": "Logistics Fleet Travel Card",
+      "doc_type": "offer",
+      "summary": "A mid-market logistics travel card with 3% back on travel, 2% on fuel and a $95 annual fee.",
+      "file": "offer-002.md",
+      "metadata": {
+        "industry": "logistics",
+        "spend_category": "travel",
+        "company_size": "mid",
+        "offer_type": "travel",
+        "eligibility": "standard"
+      },
+      "word_count": 274
+    },
+    {
+      "id": "offer-003",
+      "title": "Logistics Working Capital Inventory Card",
+      "doc_type": "offer",
+      "summary": "An inventory card for established mid-size logistics firms with 2.5% back on inventory up to $120,000 monthly.",
+      "file": "offer-003.md",
+      "metadata": {
+        "industry": "logistics",
+        "spend_category": "inventory",
+        "company_size": "mid",
+        "offer_type": "inventory",
+        "eligibility": "relationship"
+      },
+      "word_count": 276
+    },
+    {
+      "id": "offer-004",
+      "title": "Retail Inventory Growth Card",
+      "doc_type": "offer",
+      "summary": "A no-fee retail inventory card: 3% on stock up to $60,000 per quarter and 2% on advertising.",
+      "file": "offer-004.md",
+      "metadata": {
+        "industry": "retail",
+        "spend_category": "inventory",
+        "company_size": "small",
+        "offer_type": "inventory",
+        "eligibility": "standard"
+      },
+      "word_count": 263
+    },
+    {
+      "id": "offer-005",
+      "title": "Retail Digital Advertising Card",
+      "doc_type": "offer",
+      "summary": "A no-fee card for small retailers with 3.5% back on digital advertising up to $25,000 monthly.",
+      "file": "offer-005.md",
+      "metadata": {
+        "industry": "retail",
+        "spend_category": "advertising",
+        "company_size": "small",
+        "offer_type": "advertising",
+        "eligibility": "standard"
+      },
+      "word_count": 261
+    },
+    {
+      "id": "offer-006",
+      "title": "Retail Travel & Events Card",
+      "doc_type": "offer",
+      "summary": "A relationship travel card for mid-size retailers with 3% back on travel and events up to $50,000 monthly.",
+      "file": "offer-006.md",
+      "metadata": {
+        "industry": "retail",
+        "spend_category": "travel",
+        "company_size": "mid",
+        "offer_type": "travel",
+        "eligibility": "relationship"
+      },
+      "word_count": 259
+    },
+    {
+      "id": "offer-007",
+      "title": "SaaS Cloud Software Card",
+      "doc_type": "offer",
+      "summary": "A no-fee card built for micro SaaS teams with 5% back on software up to $12,000 monthly.",
+      "file": "offer-007.md",
+      "metadata": {
+        "industry": "saas",
+        "spend_category": "software",
+        "company_size": "micro",
+        "offer_type": "software",
+        "eligibility": "broad"
+      },
+      "word_count": 259
+    },
+    {
+      "id": "offer-008",
+      "title": "SaaS Scale Travel Card",
+      "doc_type": "offer",
+      "summary": "A mid-market SaaS card with 4% on software and 3% on travel, for a $195 annual fee.",
+      "file": "offer-008.md",
+      "metadata": {
+        "industry": "saas",
+        "spend_category": "travel",
+        "company_size": "mid",
+        "offer_type": "travel",
+        "eligibility": "standard"
+      },
+      "word_count": 261
+    },
+    {
+      "id": "offer-009",
+      "title": "SaaS Paid Search Card",
+      "doc_type": "offer",
+      "summary": "A no-fee growth card for small SaaS companies with 3.5% back on advertising up to $40,000 a month.",
+      "file": "offer-009.md",
+      "metadata": {
+        "industry": "saas",
+        "spend_category": "advertising",
+        "company_size": "small",
+        "offer_type": "advertising",
+        "eligibility": "standard"
+      },
+      "word_count": 248
+    },
+    {
+      "id": "offer-010",
+      "title": "Manufacturing Raw Materials Card",
+      "doc_type": "offer",
+      "summary": "A raw materials card for mid-size manufacturers with 2.75% back on inventory up to $250,000 monthly.",
+      "file": "offer-010.md",
+      "metadata": {
+        "industry": "manufacturing",
+        "spend_category": "inventory",
+        "company_size": "mid",
+        "offer_type": "inventory",
+        "eligibility": "standard"
+      },
+      "word_count": 258
+    },
+    {
+      "id": "offer-011",
+      "title": "Manufacturing Freight Fuel Card",
+      "doc_type": "offer",
+      "summary": "A fuel card for mid-size manufacturers with 3.5% back on fuel up to $80,000 monthly and 1.25% on inventory.",
+      "file": "offer-011.md",
+      "metadata": {
+        "industry": "manufacturing",
+        "spend_category": "fuel",
+        "company_size": "mid",
+        "offer_type": "fuel",
+        "eligibility": "relationship"
+      },
+      "word_count": 264
+    },
+    {
+      "id": "offer-012",
+      "title": "Manufacturing Trade Show Travel Card",
+      "doc_type": "offer",
+      "summary": "A no-fee travel card for small manufacturers with 3% on travel and 2% on advertising.",
+      "file": "offer-012.md",
+      "metadata": {
+        "industry": "manufacturing",
+        "spend_category": "travel",
+        "company_size": "small",
+        "offer_type": "travel",
+        "eligibility": "standard"
+      },
+      "word_count": 260
+    },
+    {
+      "id": "offer-013",
+      "title": "Healthcare Clinical Supplies Card",
+      "doc_type": "offer",
+      "summary": "A clinical supplies card for mid-size practices with 3% back on supplies up to $150,000 monthly.",
+      "file": "offer-013.md",
+      "metadata": {
+        "industry": "healthcare",
+        "spend_category": "inventory",
+        "company_size": "mid",
+        "offer_type": "inventory",
+        "eligibility": "standard"
+      },
+      "word_count": 262
+    },
+    {
+      "id": "offer-014",
+      "title": "Healthcare Practice Software Card",
+      "doc_type": "offer",
+      "summary": "A no-fee software card for small healthcare practices with 4% back on software up to $20,000 monthly.",
+      "file": "offer-014.md",
+      "metadata": {
+        "industry": "healthcare",
+        "spend_category": "software",
+        "company_size": "small",
+        "offer_type": "software",
+        "eligibility": "standard"
+      },
+      "word_count": 255
+    },
+    {
+      "id": "offer-015",
+      "title": "Healthcare Patient Outreach Advertising Card",
+      "doc_type": "offer",
+      "summary": "A no-fee card for small practices with 3% back on patient outreach advertising up to $15,000 monthly.",
+      "file": "offer-015.md",
+      "metadata": {
+        "industry": "healthcare",
+        "spend_category": "advertising",
+        "company_size": "small",
+        "offer_type": "advertising",
+        "eligibility": "standard"
+      },
+      "word_count": 257
+    },
+    {
+      "id": "offer-016",
+      "title": "Hospitality Fuel & Fleet Card",
+      "doc_type": "offer",
+      "summary": "A no-fee fuel card for small hospitality businesses with 3.5% back on fuel and delivery fuel up to $25,000 monthly.",
+      "file": "offer-016.md",
+      "metadata": {
+        "industry": "hospitality",
+        "spend_category": "fuel",
+        "company_size": "small",
+        "offer_type": "fuel",
+        "eligibility": "standard"
+      },
+      "word_count": 261
+    },
+    {
+      "id": "offer-017",
+      "title": "Hospitality Guest Experience Travel Card",
+      "doc_type": "offer",
+      "summary": "A mid-market hospitality travel card with 4% back on travel and guest services up to $50,000 monthly.",
+      "file": "offer-017.md",
+      "metadata": {
+        "industry": "hospitality",
+        "spend_category": "travel",
+        "company_size": "mid",
+        "offer_type": "travel",
+        "eligibility": "standard"
+      },
+      "word_count": 263
+    },
+    {
+      "id": "offer-018",
+      "title": "Hospitality Supplier Inventory Card",
+      "doc_type": "offer",
+      "summary": "A no-fee supplier inventory card for small hospitality firms with 2.5% back on food and supplier stock up to $40,000 monthly.",
+      "file": "offer-018.md",
+      "metadata": {
+        "industry": "hospitality",
+        "spend_category": "inventory",
+        "company_size": "small",
+        "offer_type": "inventory",
+        "eligibility": "standard"
+      },
+      "word_count": 263
+    },
+    {
+      "id": "offer-019",
+      "title": "Enterprise Multi-Spend Travel Card",
+      "doc_type": "offer",
+      "summary": "An enterprise travel card with 3% back on travel, 2% on all other purchases and no monthly cashback cap.",
+      "file": "offer-019.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "travel",
+        "company_size": "enterprise",
+        "offer_type": "travel",
+        "eligibility": "relationship"
+      },
+      "word_count": 261
+    },
+    {
+      "id": "offer-020",
+      "title": "Enterprise Digital Transformation Software Card",
+      "doc_type": "offer",
+      "summary": "An enterprise technology card with 3% back on software and advertising up to $150,000 combined monthly.",
+      "file": "offer-020.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "software",
+        "company_size": "enterprise",
+        "offer_type": "software",
+        "eligibility": "industry-specific"
+      },
+      "word_count": 262
+    },
+    {
+      "id": "benefit-001",
+      "title": "Fuel Purchase Protection",
+      "doc_type": "benefit",
+      "summary": "Reimburses contaminated fuel repairs when the card is used at a qualifying fuel station, up to $5,000 per claim.",
+      "file": "benefit-001.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "fuel",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 163
+    },
+    {
+      "id": "benefit-002",
+      "title": "Travel Disruption Cover",
+      "doc_type": "benefit",
+      "summary": "Covers reasonable costs when a covered business trip is delayed by more than six hours, up to $500 per trip.",
+      "file": "benefit-002.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "travel",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 143
+    },
+    {
+      "id": "benefit-003",
+      "title": "Software Subscription Protection",
+      "doc_type": "benefit",
+      "summary": "Reimburses duplicate or post-cancellation software renewals up to $2,000 per subscription when the vendor refuses to refund.",
+      "file": "benefit-003.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "software",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 149
+    },
+    {
+      "id": "benefit-004",
+      "title": "Inventory Purchase Protection",
+      "doc_type": "benefit",
+      "summary": "Covers damaged or short-shipped inventory up to $10,000 per shipment for 90 days after delivery.",
+      "file": "benefit-004.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "inventory",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 145
+    },
+    {
+      "id": "benefit-005",
+      "title": "Advertising Spend Protection",
+      "doc_type": "benefit",
+      "summary": "Provides a statement credit for unused daily advertising spend when a platform outage pauses a live campaign, up to $1,500 per campaign.",
+      "file": "benefit-005.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "advertising",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 156
+    },
+    {
+      "id": "benefit-006",
+      "title": "Fraud Alert and Spend Controls",
+      "doc_type": "benefit",
+      "summary": "Real-time alerts, instant card freeze and category-level spend limits for every commercial account.",
+      "file": "benefit-006.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 142
+    },
+    {
+      "id": "benefit-007",
+      "title": "Employee Card Limits",
+      "doc_type": "benefit",
+      "summary": "Issue up to 50 employee cards at no extra fee, each with its own monthly limit and merchant category controls.",
+      "file": "benefit-007.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 148
+    },
+    {
+      "id": "benefit-008",
+      "title": "Receipt Capture and Expense Sync",
+      "doc_type": "benefit",
+      "summary": "Mobile receipt capture, automatic matching and accounting sync for 24 months of receipt history.",
+      "file": "benefit-008.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "software",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 141
+    },
+    {
+      "id": "benefit-009",
+      "title": "Vendor Dispute Support",
+      "doc_type": "benefit",
+      "summary": "A dedicated disputes team helps resolve supplier and merchant charge disputes, with an initial review within 10 business days.",
+      "file": "benefit-009.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "inventory",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 149
+    },
+    {
+      "id": "benefit-010",
+      "title": "Inventory Payment Flexibility",
+      "doc_type": "benefit",
+      "summary": "Moves eligible inventory purchases to a 55-day payment window for a 1.5% fee per purchase.",
+      "file": "benefit-010.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "inventory",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 137
+    },
+    {
+      "id": "industry-001",
+      "title": "Logistics Industry Brief",
+      "doc_type": "industry",
+      "summary": "Small logistics firms are fuel-intensive and price-sensitive; fleet travel and packaging inventory are the next largest spend pools.",
+      "file": "industry-001.md",
+      "metadata": {
+        "industry": "logistics",
+        "spend_category": "fuel",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 194
+    },
+    {
+      "id": "industry-002",
+      "title": "Retail Industry Brief",
+      "doc_type": "industry",
+      "summary": "Small retailers balance seasonal inventory with digital advertising; mid-size chains add supplier events and travel.",
+      "file": "industry-002.md",
+      "metadata": {
+        "industry": "retail",
+        "spend_category": "inventory",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 174
+    },
+    {
+      "id": "industry-003",
+      "title": "SaaS Industry Brief",
+      "doc_type": "industry",
+      "summary": "SaaS firms are software-heavy, with paid search and travel as the next largest categories; micro teams value broad eligibility.",
+      "file": "industry-003.md",
+      "metadata": {
+        "industry": "saas",
+        "spend_category": "software",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 180
+    },
+    {
+      "id": "industry-004",
+      "title": "Manufacturing Industry Brief",
+      "doc_type": "industry",
+      "summary": "Mid-size manufacturers concentrate spend in raw materials and fuel, with trade-show travel important for small firms.",
+      "file": "industry-004.md",
+      "metadata": {
+        "industry": "manufacturing",
+        "spend_category": "inventory",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 173
+    },
+    {
+      "id": "industry-005",
+      "title": "Healthcare Industry Brief",
+      "doc_type": "industry",
+      "summary": "Licensed healthcare practices spend on clinical supplies and software; outreach advertising must follow privacy rules.",
+      "file": "industry-005.md",
+      "metadata": {
+        "industry": "healthcare",
+        "spend_category": "inventory",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 165
+    },
+    {
+      "id": "industry-006",
+      "title": "Hospitality Industry Brief",
+      "doc_type": "industry",
+      "summary": "Small hospitality firms split spend across supplier inventory and delivery fuel; mid-size operators add guest travel services.",
+      "file": "industry-006.md",
+      "metadata": {
+        "industry": "hospitality",
+        "spend_category": "travel",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 168
+    },
+    {
+      "id": "spend-001",
+      "title": "Fuel Spend Brief",
+      "doc_type": "spend_category",
+      "summary": "Fuel is the most common first card use case for logistics, manufacturing and hospitality fleets.",
+      "file": "spend-001.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "fuel",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 169
+    },
+    {
+      "id": "spend-002",
+      "title": "Travel Spend Brief",
+      "doc_type": "spend_category",
+      "summary": "Travel spend spans airlines, hotels, rail and events; mid-size firms want separate caps and employee cards.",
+      "file": "spend-002.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "travel",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 167
+    },
+    {
+      "id": "spend-003",
+      "title": "Software Spend Brief",
+      "doc_type": "spend_category",
+      "summary": "Software and cloud are recurring, high-margin spend pools for SaaS and healthcare; rates are high but capped.",
+      "file": "spend-003.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "software",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 171
+    },
+    {
+      "id": "spend-004",
+      "title": "Inventory Spend Brief",
+      "doc_type": "spend_category",
+      "summary": "Inventory is the largest spend pool for retail, manufacturing and hospitality suppliers, with quarterly or monthly caps.",
+      "file": "spend-004.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "inventory",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 167
+    },
+    {
+      "id": "spend-005",
+      "title": "Advertising Spend Brief",
+      "doc_type": "spend_category",
+      "summary": "Digital advertising is a fast-growing card spend pool for retail and SaaS, with platform-direct payments required for the bonus rate.",
+      "file": "spend-005.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "advertising",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 174
+    },
+    {
+      "id": "elig-001",
+      "title": "SME Trading History Rule",
+      "doc_type": "eligibility_rule",
+      "summary": "Small businesses need at least 12 months of trading history for standard offers; mid-size firms need 24 months.",
+      "file": "elig-001.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "small",
+        "offer_type": "general",
+        "eligibility": "standard"
+      },
+      "word_count": 143
+    },
+    {
+      "id": "elig-002",
+      "title": "Micro-Enterprise Documentation Rule",
+      "doc_type": "eligibility_rule",
+      "summary": "Micro-enterprises need a proprietor identity document, 3 months of bank statements and a registered business number.",
+      "file": "elig-002.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "software",
+        "company_size": "micro",
+        "offer_type": "general",
+        "eligibility": "broad"
+      },
+      "word_count": 129
+    },
+    {
+      "id": "elig-003",
+      "title": "Logistics Fuel Eligibility Rule",
+      "doc_type": "eligibility_rule",
+      "summary": "Small logistics fuel offers require 12 months of trading and at least $5,000 in monthly fuel spend.",
+      "file": "elig-003.md",
+      "metadata": {
+        "industry": "logistics",
+        "spend_category": "fuel",
+        "company_size": "small",
+        "offer_type": "general",
+        "eligibility": "standard"
+      },
+      "word_count": 135
+    },
+    {
+      "id": "elig-004",
+      "title": "Healthcare Inventory Eligibility Rule",
+      "doc_type": "eligibility_rule",
+      "summary": "Healthcare inventory offers require a current licence, 24 months of trading and $10,000 in monthly supply spend.",
+      "file": "elig-004.md",
+      "metadata": {
+        "industry": "healthcare",
+        "spend_category": "inventory",
+        "company_size": "mid",
+        "offer_type": "general",
+        "eligibility": "standard"
+      },
+      "word_count": 130
+    },
+    {
+      "id": "elig-005",
+      "title": "SaaS Software Eligibility Rule",
+      "doc_type": "eligibility_rule",
+      "summary": "SaaS software offers require a registered software business, 6 months of trading and at least $1,500 in monthly software spend.",
+      "file": "elig-005.md",
+      "metadata": {
+        "industry": "saas",
+        "spend_category": "software",
+        "company_size": "micro",
+        "offer_type": "general",
+        "eligibility": "broad"
+      },
+      "word_count": 129
+    },
+    {
+      "id": "elig-006",
+      "title": "Enterprise Relationship Pricing Rule",
+      "doc_type": "eligibility_rule",
+      "summary": "Enterprise relationship pricing requires 36 months of trading, $2 million in annual revenue and an annual review.",
+      "file": "elig-006.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "travel",
+        "company_size": "enterprise",
+        "offer_type": "general",
+        "eligibility": "relationship"
+      },
+      "word_count": 130
+    },
+    {
+      "id": "elig-007",
+      "title": "Hospitality Travel Eligibility Rule",
+      "doc_type": "eligibility_rule",
+      "summary": "Mid-size hospitality travel offers require 24 months of trading and at least $12,000 in monthly travel and guest-service spend.",
+      "file": "elig-007.md",
+      "metadata": {
+        "industry": "hospitality",
+        "spend_category": "travel",
+        "company_size": "mid",
+        "offer_type": "general",
+        "eligibility": "standard"
+      },
+      "word_count": 128
+    },
+    {
+      "id": "elig-008",
+      "title": "Retail Inventory Eligibility Rule",
+      "doc_type": "eligibility_rule",
+      "summary": "Small retail inventory offers require 12 months of trading and at least $7,500 in monthly inventory spend.",
+      "file": "elig-008.md",
+      "metadata": {
+        "industry": "retail",
+        "spend_category": "inventory",
+        "company_size": "small",
+        "offer_type": "general",
+        "eligibility": "standard"
+      },
+      "word_count": 117
+    },
+    {
+      "id": "elig-009",
+      "title": "Manufacturing Fuel Eligibility Rule",
+      "doc_type": "eligibility_rule",
+      "summary": "Manufacturing fuel offers require 24 months of trading or an existing relationship and $15,000 in monthly fuel spend.",
+      "file": "elig-009.md",
+      "metadata": {
+        "industry": "manufacturing",
+        "spend_category": "fuel",
+        "company_size": "mid",
+        "offer_type": "general",
+        "eligibility": "relationship"
+      },
+      "word_count": 121
+    },
+    {
+      "id": "elig-010",
+      "title": "Prohibited Industries and Review Triggers",
+      "doc_type": "eligibility_rule",
+      "summary": "Gambling, cryptocurrency trading and cash-intensive businesses are excluded; adverse media and licence expiry trigger review.",
+      "file": "elig-010.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 143
+    },
+    {
+      "id": "campaign-001",
+      "title": "Fuel the Fleet Q1",
+      "doc_type": "campaign",
+      "summary": "Q1 acquisition campaign for the Logistics Fuel Cashback Card aimed at small logistics firms with high monthly fuel spend.",
+      "file": "campaign-001.md",
+      "metadata": {
+        "industry": "logistics",
+        "spend_category": "fuel",
+        "company_size": "small",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 210
+    },
+    {
+      "id": "campaign-002",
+      "title": "Fleet Travel Refresh",
+      "doc_type": "campaign",
+      "summary": "Mid-market campaign for the Logistics Fleet Travel Card focused on combining driver fuel and account-team travel on one card.",
+      "file": "campaign-002.md",
+      "metadata": {
+        "industry": "logistics",
+        "spend_category": "travel",
+        "company_size": "mid",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 186
+    },
+    {
+      "id": "campaign-003",
+      "title": "Inventory Working Capital Sprint",
+      "doc_type": "campaign",
+      "summary": "Relationship-client campaign for the Logistics Working Capital Inventory Card targeting firms with packaging and parts inventory.",
+      "file": "campaign-003.md",
+      "metadata": {
+        "industry": "logistics",
+        "spend_category": "inventory",
+        "company_size": "mid",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 175
+    },
+    {
+      "id": "campaign-004",
+      "title": "Retail Stock-Up Spring",
+      "doc_type": "campaign",
+      "summary": "Seasonal inventory campaign for the Retail Inventory Growth Card timed before the spring restocking period.",
+      "file": "campaign-004.md",
+      "metadata": {
+        "industry": "retail",
+        "spend_category": "inventory",
+        "company_size": "small",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 186
+    },
+    {
+      "id": "campaign-005",
+      "title": "Retail Search Accelerator",
+      "doc_type": "campaign",
+      "summary": "Digital advertising campaign for the Retail Digital Advertising Card targeting ad-heavy small retail brands.",
+      "file": "campaign-005.md",
+      "metadata": {
+        "industry": "retail",
+        "spend_category": "advertising",
+        "company_size": "small",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 173
+    },
+    {
+      "id": "campaign-006",
+      "title": "Retail Events Comeback",
+      "doc_type": "campaign",
+      "summary": "Relationship campaign for the Retail Travel & Events Card aimed at mid-size retail chains attending trade shows.",
+      "file": "campaign-006.md",
+      "metadata": {
+        "industry": "retail",
+        "spend_category": "travel",
+        "company_size": "mid",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 163
+    },
+    {
+      "id": "campaign-007",
+      "title": "SaaS Launchpad",
+      "doc_type": "campaign",
+      "summary": "Self-serve acquisition campaign for the SaaS Cloud Software Card targeting micro SaaS teams.",
+      "file": "campaign-007.md",
+      "metadata": {
+        "industry": "saas",
+        "spend_category": "software",
+        "company_size": "micro",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 179
+    },
+    {
+      "id": "campaign-008",
+      "title": "SaaS Scale Abroad",
+      "doc_type": "campaign",
+      "summary": "Mid-market campaign for the SaaS Scale Travel Card targeting sales-led SaaS firms expanding into new regions.",
+      "file": "campaign-008.md",
+      "metadata": {
+        "industry": "saas",
+        "spend_category": "travel",
+        "company_size": "mid",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 175
+    },
+    {
+      "id": "campaign-009",
+      "title": "SaaS Paid Search Boost",
+      "doc_type": "campaign",
+      "summary": "Growth campaign for the SaaS Paid Search Card aimed at small SaaS companies with rising acquisition budgets.",
+      "file": "campaign-009.md",
+      "metadata": {
+        "industry": "saas",
+        "spend_category": "advertising",
+        "company_size": "small",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 180
+    },
+    {
+      "id": "campaign-010",
+      "title": "Manufacturing Materials Efficiency",
+      "doc_type": "campaign",
+      "summary": "Mid-market campaign for the Manufacturing Raw Materials Card with a focus on cashback on approved supplier spend.",
+      "file": "campaign-010.md",
+      "metadata": {
+        "industry": "manufacturing",
+        "spend_category": "inventory",
+        "company_size": "mid",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 167
+    },
+    {
+      "id": "campaign-011",
+      "title": "Freight Fuel Audit",
+      "doc_type": "campaign",
+      "summary": "Consultative campaign for the Manufacturing Freight Fuel Card built around a free fuel-spend audit.",
+      "file": "campaign-011.md",
+      "metadata": {
+        "industry": "manufacturing",
+        "spend_category": "fuel",
+        "company_size": "mid",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 168
+    },
+    {
+      "id": "campaign-012",
+      "title": "Trade Show Season",
+      "doc_type": "campaign",
+      "summary": "Seasonal campaign for the Manufacturing Trade Show Travel Card targeting small exhibitors.",
+      "file": "campaign-012.md",
+      "metadata": {
+        "industry": "manufacturing",
+        "spend_category": "travel",
+        "company_size": "small",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 163
+    },
+    {
+      "id": "campaign-013",
+      "title": "Clinic Supplies Resilience",
+      "doc_type": "campaign",
+      "summary": "Compliance-first campaign for the Healthcare Clinical Supplies Card aimed at multi-site clinics.",
+      "file": "campaign-013.md",
+      "metadata": {
+        "industry": "healthcare",
+        "spend_category": "inventory",
+        "company_size": "mid",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 163
+    },
+    {
+      "id": "campaign-014",
+      "title": "Practice Software Savings",
+      "doc_type": "campaign",
+      "summary": "Campaign for the Healthcare Practice Software Card focused on small practices paying for records, billing and telehealth tools.",
+      "file": "campaign-014.md",
+      "metadata": {
+        "industry": "healthcare",
+        "spend_category": "software",
+        "company_size": "small",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 170
+    },
+    {
+      "id": "campaign-015",
+      "title": "Guest Travel Peak",
+      "doc_type": "campaign",
+      "summary": "Pre-peak campaign for the Hospitality Guest Experience Travel Card aimed at mid-size hotels and travel groups.",
+      "file": "campaign-015.md",
+      "metadata": {
+        "industry": "hospitality",
+        "spend_category": "travel",
+        "company_size": "mid",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 171
+    },
+    {
+      "id": "mcc-001",
+      "title": "Fuel Stations and Fleet Fuel Suppliers",
+      "doc_type": "merchant_category",
+      "summary": "Qualifying fuel merchants include retail fuel stations and fleet fuel suppliers; tolls, parking and repairs do not qualify.",
+      "file": "mcc-001.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "fuel",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 137
+    },
+    {
+      "id": "mcc-002",
+      "title": "Airlines, Hotels and Rail",
+      "doc_type": "merchant_category",
+      "summary": "Qualifying travel merchants include airlines, hotels, rail and approved travel management companies.",
+      "file": "mcc-002.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "travel",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 123
+    },
+    {
+      "id": "mcc-003",
+      "title": "Cloud and Business Software",
+      "doc_type": "merchant_category",
+      "summary": "Direct vendor payments for cloud hosting, developer tools and business applications qualify for the software rate.",
+      "file": "mcc-003.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "software",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 113
+    },
+    {
+      "id": "mcc-004",
+      "title": "Wholesale and Raw Materials Suppliers",
+      "doc_type": "merchant_category",
+      "summary": "Approved wholesalers and raw-material suppliers qualify for inventory cashback; capital equipment does not.",
+      "file": "mcc-004.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "inventory",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 110
+    },
+    {
+      "id": "mcc-005",
+      "title": "Digital Advertising Platforms",
+      "doc_type": "merchant_category",
+      "summary": "Search, social and affiliate platforms paid directly qualify for advertising cashback; agency fees do not.",
+      "file": "mcc-005.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "advertising",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 109
+    },
+    {
+      "id": "mcc-006",
+      "title": "Clinical and Medical Suppliers",
+      "doc_type": "merchant_category",
+      "summary": "Approved medical and dental suppliers qualify for clinical supply cashback; pharmaceuticals and payroll do not.",
+      "file": "mcc-006.md",
+      "metadata": {
+        "industry": "healthcare",
+        "spend_category": "inventory",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 112
+    },
+    {
+      "id": "mcc-007",
+      "title": "Food and Hospitality Wholesalers",
+      "doc_type": "merchant_category",
+      "summary": "Approved food, beverage and operating supply wholesalers qualify; alcohol and tobacco are excluded.",
+      "file": "mcc-007.md",
+      "metadata": {
+        "industry": "hospitality",
+        "spend_category": "inventory",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 104
+    },
+    {
+      "id": "mcc-008",
+      "title": "Travel and Guest Experience Providers",
+      "doc_type": "merchant_category",
+      "summary": "Ground transport, tours, event venues and booking platforms qualify for guest-service cashback when paid directly.",
+      "file": "mcc-008.md",
+      "metadata": {
+        "industry": "hospitality",
+        "spend_category": "travel",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 109
+    },
+    {
+      "id": "guide-001",
+      "title": "How Offer Terms Are Structured",
+      "doc_type": "guide",
+      "summary": "Every synthetic offer states earn rate, cap, annual fee, welcome bonus and eligibility in the same order.",
+      "file": "guide-001.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 149
+    },
+    {
+      "id": "guide-002",
+      "title": "Cashback vs Statement Credit",
+      "doc_type": "guide",
+      "summary": "Cashback is ongoing rewards credited monthly; a statement credit is a one-time welcome or protection payment.",
+      "file": "guide-002.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 134
+    },
+    {
+      "id": "guide-003",
+      "title": "Spend Caps and Earning Tiers",
+      "doc_type": "guide",
+      "summary": "Caps apply either monthly, quarterly or per combined category; above the cap, spend earns the base rate.",
+      "file": "guide-003.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 138
+    },
+    {
+      "id": "guide-004",
+      "title": "Welcome Bonus Mechanics",
+      "doc_type": "guide",
+      "summary": "Welcome credits require a spend threshold within a fixed window, usually 60 or 90 days.",
+      "file": "guide-004.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 138
+    },
+    {
+      "id": "guide-005",
+      "title": "Eligibility Review Process",
+      "doc_type": "guide",
+      "summary": "Review runs in four steps: completeness, licence and trading checks, spend verification and manual risk review.",
+      "file": "guide-005.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 133
+    },
+    {
+      "id": "guide-006",
+      "title": "Adding Employee Cards",
+      "doc_type": "guide",
+      "summary": "Up to 50 employee cards are available at no extra fee, each with its own limit and category controls.",
+      "file": "guide-006.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 129
+    },
+    {
+      "id": "guide-007",
+      "title": "Monthly Spend Reporting",
+      "doc_type": "guide",
+      "summary": "The dashboard reports spend by category and card, with CSV export and 24 months of history.",
+      "file": "guide-007.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 123
+    },
+    {
+      "id": "guide-008",
+      "title": "Offer Matching Methodology",
+      "doc_type": "guide",
+      "summary": "Match score = 40% spend fit, 25% industry fit, 15% size fit and 20% retrieval relevance; eligibility is a separate check.",
+      "file": "guide-008.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 147
+    },
+    {
+      "id": "guide-009",
+      "title": "Campaign Measurement Basics",
+      "doc_type": "guide",
+      "summary": "Use holdouts, a 30-day attribution window and cost per qualified action as the primary KPI.",
+      "file": "guide-009.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 134
+    },
+    {
+      "id": "guide-010",
+      "title": "Guardrails for AI-Generated Pitches",
+      "doc_type": "guide",
+      "summary": "AI pitches may use only cited offer facts, must show the disclaimer and must never promise approval.",
+      "file": "guide-010.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 138
+    },
+    {
+      "id": "policy-001",
+      "title": "Offer Terms Disclosure Standard",
+      "doc_type": "policy",
+      "summary": "Every offer communication must state the earn rate, cap, annual fee and that eligibility is subject to review.",
+      "file": "policy-001.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 138
+    },
+    {
+      "id": "policy-002",
+      "title": "Synthetic Data and Test Labels",
+      "doc_type": "policy",
+      "summary": "All corpus documents, prospects, labels and metrics in this project are synthetic and must be labelled as such.",
+      "file": "policy-002.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 139
+    },
+    {
+      "id": "policy-003",
+      "title": "AI Answer Citation Policy",
+      "doc_type": "policy",
+      "summary": "Every factual sentence in an assistant answer must cite a retrieved doc id; uncited claims are removed.",
+      "file": "policy-003.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 141
+    },
+    {
+      "id": "policy-004",
+      "title": "Refusal Policy for Out-of-Scope Requests",
+      "doc_type": "policy",
+      "summary": "The assistant refuses real issuer terms, personal data, approval guarantees and professional advice.",
+      "file": "policy-004.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 137
+    },
+    {
+      "id": "policy-005",
+      "title": "Prospect Data Minimization",
+      "doc_type": "policy",
+      "summary": "Store only the fields needed for scoring and recommendation; no contact details or personal data.",
+      "file": "policy-005.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 131
+    },
+    {
+      "id": "policy-006",
+      "title": "Fair Marketing Review",
+      "doc_type": "policy",
+      "summary": "Offers and campaigns must be reviewed for fair treatment and must not use discriminatory targeting attributes.",
+      "file": "policy-006.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 130
+    },
+    {
+      "id": "policy-007",
+      "title": "Rate and Fee Language Standard",
+      "doc_type": "policy",
+      "summary": "Rates are written as percentages with the cap and period; fees are written in dollars per year.",
+      "file": "policy-007.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 135
+    },
+    {
+      "id": "policy-008",
+      "title": "Offer Version Control",
+      "doc_type": "policy",
+      "summary": "Each offer has one canonical document id; changes create a new version and update the evaluation set.",
+      "file": "policy-008.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 130
+    },
+    {
+      "id": "policy-009",
+      "title": "Campaign Claim Substantiation",
+      "doc_type": "policy",
+      "summary": "Every numeric claim in a campaign must trace to an offer document or an approved measurement note.",
+      "file": "policy-009.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 120
+    },
+    {
+      "id": "policy-010",
+      "title": "Offer Dispute Handling",
+      "doc_type": "policy",
+      "summary": "Cardholders can dispute billing errors within 60 days; the disputes team gives an initial review within 10 business days.",
+      "file": "policy-010.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 123
+    },
+    {
+      "id": "policy-011",
+      "title": "Accessible Marketing Content",
+      "doc_type": "policy",
+      "summary": "Campaign content must meet AA contrast, keyboard access, captions and readable font sizes.",
+      "file": "policy-011.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 118
+    },
+    {
+      "id": "policy-012",
+      "title": "Vendor and Merchant Category Review",
+      "doc_type": "policy",
+      "summary": "Merchant category assignments are reviewed twice a year and whenever a supplier changes its business model.",
+      "file": "policy-012.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 127
+    },
+    {
+      "id": "policy-013",
+      "title": "Model Risk Review for Propensity Scores",
+      "doc_type": "policy",
+      "summary": "Propensity scores are decision support; performance, calibration and drift are reviewed before production use.",
+      "file": "policy-013.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 122
+    },
+    {
+      "id": "policy-014",
+      "title": "Human-in-the-Loop for Recommendations",
+      "doc_type": "policy",
+      "summary": "An analyst reviews every recommended offer and AI pitch before it is used with a prospect.",
+      "file": "policy-014.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 121
+    },
+    {
+      "id": "policy-015",
+      "title": "Retention of Evaluation Artifacts",
+      "doc_type": "policy",
+      "summary": "Evaluation scripts, labelled questions, metrics and plots are versioned so any README number can be reproduced.",
+      "file": "policy-015.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 125
+    },
+    {
+      "id": "glossary-001",
+      "title": "Glossary of Terms",
+      "doc_type": "glossary",
+      "summary": "Definitions for cashback, cap, statement credit, RRF, recall@k, MRR, faithfulness, context precision and propensity.",
+      "file": "glossary-001.md",
+      "metadata": {
+        "industry": "all",
+        "spend_category": "general",
+        "company_size": "all",
+        "offer_type": "general",
+        "eligibility": "general"
+      },
+      "word_count": 218
+    }
+  ]
+}
